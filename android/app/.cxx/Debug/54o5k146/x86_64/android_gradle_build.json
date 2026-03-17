@@ -1,0 +1,28 @@
+{
+  "buildFiles": [
+    "/home/rain/Software/flutter/flutter/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/home/rain/Software/android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/home/rain/Flutter/mytiktok/tiktokjcy/android/app/.cxx/Debug/54o5k146/x86_64",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/home/rain/Software/android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/home/rain/Flutter/mytiktok/tiktokjcy/android/app/.cxx/Debug/54o5k146/x86_64",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {},
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/home/rain/Software/android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/linux-x86_64/bin/clang.lld",
+      "cppCompilerExecutable": "/home/rain/Software/android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [],
+  "cppFileExtensions": []
+}

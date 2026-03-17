@@ -1,0 +1,2 @@
+/home/rain/Flutter/mytiktok/tiktokjcy/android/app/.cxx/Debug/54o5k146/armeabi-v7a/CMakeFiles/edit_cache.dir
+/home/rain/Flutter/mytiktok/tiktokjcy/android/app/.cxx/Debug/54o5k146/armeabi-v7a/CMakeFiles/rebuild_cache.dir

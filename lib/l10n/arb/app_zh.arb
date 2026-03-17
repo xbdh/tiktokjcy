@@ -1,0 +1,3470 @@
+{
+  "@@locale": "zh",
+  "@@last_modified": "2025-08-15T00:00:00.000Z",
+  
+  "language": "语言",
+  "@language": {
+    "description": "Language selection text"
+  },
+  
+  "fromAroundTheWorld": "来自全球",
+  "@fromAroundTheWorld": {
+    "description": "Text showing content from around the world"
+  },
+  
+  "continueText": "继续",
+  "@continueText": {
+    "description": "Continue button text"
+  },
+  
+  "shareYourTalent": "与世界各地的人分享你的才华，建立健康的粉丝群。",
+  "@shareYourTalent": {
+    "description": "Onboarding text about sharing talent"
+  },
+  
+  "next": "下一步",
+  "@next": {
+    "description": "Next button text"
+  },
+  
+  "getAppreciated": "获得赞赏",
+  "@getAppreciated": {
+    "description": "Get appreciated section title"
+  },
+  
+  "select": "选择",
+  "@select": {
+    "description": "Select button text"
+  },
+  
+  "collectLikesAndComments": "收集粉丝的点赞和评论，激励你创作更多内容！",
+  "@collectLikesAndComments": {
+    "description": "Description about collecting likes and comments"
+  },
+  
+  "multipleSocialGateways": "多种社交入口",
+  "@multipleSocialGateways": {
+    "description": "Multiple social gateways section title"
+  },
+  
+  "postContentOptions": "发布短视频、图片、视频或直播。选择最适合你和观众的方式！",
+  "@postContentOptions": {
+    "description": "Description of content posting options"
+  },
+  
+  "nearby": "附近",
+  "@nearby": {
+    "description": "Nearby content filter"
+  },
+  
+  "following": "关注中",
+  "@following": {
+    "description": "Following content filter"
+  },
+  
+  "followersOnly": "仅粉丝",
+  "@followersOnly": {
+    "description": "Followers only privacy setting"
+  },
+  
+  "everyone": "所有人",
+  "@everyone": {
+    "description": "Everyone privacy setting"
+  },
+  
+  "follow": "关注",
+  "@follow": {
+    "description": "Follow button text"
+  },
+  
+  "more": "更多",
+  "@more": {
+    "description": "More button text"
+  },
+  
+  "less": "更少",
+  "@less": {
+    "description": "Less button text"
+  },
+  
+  "comments": "评论",
+  "@comments": {
+    "description": "Comments section title"
+  },
+  
+  "reply": "回复",
+  "@reply": {
+    "description": "Reply button text"
+  },
+  
+  "likes": "点赞",
+  "@likes": {
+    "description": "Likes count text"
+  },
+  
+  "view": "查看",
+  "@view": {
+    "description": "View button text"
+  },
+  
+  "hide": "隐藏",
+  "@hide": {
+    "description": "Hide button text"
+  },
+  
+  "replies": "回复",
+  "@replies": {
+    "description": "Replies section title"
+  },
+  
+  "views": "观看次数",
+  "@views": {
+    "description": "Views count text"
+  },
+  
+  "post": "发布",
+  "@post": {
+    "description": "Post button text"
+  },
+  
+  "posts": "帖子",
+  "@posts": {
+    "description": "Posts section title"
+  },
+  
+  "writeHere": "在此输入",
+  "@writeHere": {
+    "description": "Write here placeholder text"
+  },
+  
+  "whatDoYouThink": "你有什么想法",
+  "@whatDoYouThink": {
+    "description": "What do you think placeholder text"
+  },
+  
+  "replyingTo": "回复给",
+  "@replyingTo": {
+    "description": "Replying to text prefix"
+  },
+  
+  "coinsYouHave": "你拥有的硬币",
+  "@coinsYouHave": {
+    "description": "Coins you have text"
+  },
+  
+  "coins": "硬币",
+  "@coins": {
+    "description": "Coins plural text"
+  },
+  
+  "coin": "硬币",
+  "@coin": {
+    "description": "Coin singular text"
+  },
+  
+  "send": "发送",
+  "@send": {
+    "description": "Send button text"
+  },
+  
+  "sendGifts": "发送礼物",
+  "@sendGifts": {
+    "description": "Send gifts button text"
+  },
+  
+  "yourGiftHasBeenSent": "你的礼物已发送",
+  "@yourGiftHasBeenSent": {
+    "description": "Gift sent confirmation message"
+  },
+  
+  "successfully": "成功",
+  "@successfully": {
+    "description": "Successfully text"
+  },
+  
+  "checkVideos": "查看视频",
+  "@checkVideos": {
+    "description": "Check videos button text"
+  },
+  
+  "audioDetails": "音频详情",
+  "@audioDetails": {
+    "description": "Audio details text"
+  },
+  
+  "makeReel": "制作短视频",
+  "@makeReel": {
+    "description": "Make reel button text"
+  },
+  
+  "reels": "短视频",
+  "@reels": {
+    "description": "Reels section title"
+  },
+  
+  "reportPost": "举报 {reportType}",
+  "@reportPost": {
+    "description": "Report post text with type placeholder",
+    "placeholders": {
+      "reportType": {
+        "type": "String",
+        "description": "Type of content being reported"
+      }
+    }
+  },
+  
+  "report": "举报",
+  "@report": {
+    "description": "Report button text"
+  },
+  
+  "country": "国家",
+  "@country": {
+    "description": "Country field label"
+  },
+  
+  "description": "描述",
+  "@description": {
+    "description": "Description field label"
+  },
+  
+  "submit": "提交",
+  "@submit": {
+    "description": "Submit button text"
+  },
+  
+  "agreeToPolicy": "继续即表示你同意",
+  "@agreeToPolicy": {
+    "description": "Agreement to policy text"
+  },
+  
+  "privacyPolicy": "隐私政策",
+  "@privacyPolicy": {
+    "description": "Privacy policy link text"
+  },
+  
+  "andText": "和",
+  "@andText": {
+    "description": "And conjunction text"
+  },
+  
+  "termsOfUse": "使用条款",
+  "@termsOfUse": {
+    "description": "Terms of use link text"
+  },
+  
+  "descriptionHere": "在此描述..",
+  "@descriptionHere": {
+    "description": "Description placeholder text"
+  },
+  
+  "signIn": "登录",
+  "@signIn": {
+    "description": "Sign in button text"
+  },
+  
+  "toContinue": "继续",
+  "@toContinue": {
+    "description": "To continue text"
+  },
+  
+  "enterYourEmail": "输入你的邮箱",
+  "@enterYourEmail": {
+    "description": "Enter email placeholder text"
+  },
+  
+  "enterPassword": "输入密码",
+  "@enterPassword": {
+    "description": "Enter password placeholder text"
+  },
+  
+  "forgetPassword": "忘记密码？",
+  "@forgetPassword": {
+    "description": "Forget password link text"
+  },
+  
+  "logIn": "登录",
+  "@logIn": {
+    "description": "Log in button text"
+  },
+  
+  "logOut": "退出",
+  "@logOut": {
+    "description": "Log out button text"
+  },
+  
+  "deleteAccount": "删除账号",
+  "@deleteAccount": {
+    "description": "Delete account button text"
+  },
+  
+  "createAccountHere": "在此创建账号！",
+  "@createAccountHere": {
+    "description": "Create account link text"
+  },
+  
+  "continueWith": "继续使用",
+  "@continueWith": {
+    "description": "Continue with text prefix"
+  },
+  
+  "signUp": "注册",
+  "@signUp": {
+    "description": "Sign up text"
+  },
+  
+  "startJourney": "开始旅程",
+  "@startJourney": {
+    "description": "Start journey text"
+  },
+  
+  "fullName": "全名",
+  "@fullName": {
+    "description": "Full name field label"
+  },
+  
+  "email": "邮箱",
+  "@email": {
+    "description": "Email field label"
+  },
+  
+  "password": "密码",
+  "@password": {
+    "description": "Password field label"
+  },
+  
+  "reTypePassword": "重新输入密码",
+  "@reTypePassword": {
+    "description": "Re-type password field label"
+  },
+  
+  "enterHere": "在此输入..",
+  "@enterHere": {
+    "description": "Enter here placeholder text"
+  },
+  
+  "createAccount": "创建账号",
+  "@createAccount": {
+    "description": "Create account button text"
+  },
+  
+  "enterFullName": "输入全名",
+  "@enterFullName": {
+    "description": "Enter full name placeholder text"
+  },
+  
+  "livestreams": "直播",
+  "@livestreams": {
+    "description": "Livestreams section title"
+  },
+  
+  "searchHere": "在此搜索..",
+  "@searchHere": {
+    "description": "Search here placeholder text"
+  },
+  
+  "viewers": "观众",
+  "@viewers": {
+    "description": "Viewers count text"
+  },
+  
+  "messages": "消息",
+  "@messages": {
+    "description": "Messages section title"
+  },
+  
+  "message": "消息",
+  "@message": {
+    "description": "Message text"
+  },
+  
+  "chats": "聊天",
+  "@chats": {
+    "description": "Chats section title"
+  },
+  
+  "requests": "请求",
+  "@requests": {
+    "description": "Requests section title"
+  },
+  
+  "followers": "粉丝",
+  "@followers": {
+    "description": "Followers count text"
+  },
+  
+  "lvl": "等级",
+  "@lvl": {
+    "description": "Level abbreviation text"
+  },
+  
+  "settings": "设置",
+  "@settings": {
+    "description": "Settings menu title"
+  },
+  
+  "openSettings": "打开设置",
+  "@openSettings": {
+    "description": "Open settings button text"
+  },
+  
+  "publish": "发布",
+  "@publish": {
+    "description": "Publish button text"
+  },
+  
+  "website": "网站",
+  "@website": {
+    "description": "Website link text"
+  },
+  
+  "instagram": "Instagram",
+  "@instagram": {
+    "description": "Instagram link text"
+  },
+  
+  "youtube": "Youtube",
+  "@youtube": {
+    "description": "Youtube link text"
+  },
+  
+  "shopNow": "立即购买",
+  "@shopNow": {
+    "description": "Shop now button text"
+  },
+  
+  "feed": "动态",
+  "@feed": {
+    "description": "Feed section title"
+  },
+  
+  "activity": "活动",
+  "@activity": {
+    "description": "Activity section title"
+  },
+  
+  "system": "系统",
+  "@system": {
+    "description": "System section title"
+  },
+  
+  "story": "故事",
+  "@story": {
+    "description": "Story text"
+  },
+  
+  "unFollow": "取消关注",
+  "@unFollow": {
+    "description": "Unfollow button text"
+  },
+  
+  "goLive": "开始直播",
+  "@goLive": {
+    "description": "Go live button text"
+  },
+  
+  "levels": "等级",
+  "@levels": {
+    "description": "Levels section title"
+  },
+  
+  "gatherMoreCoins": "收集更多硬币，提升等级，并在个人资料上展示你的徽章，供所有人欣赏。",
+  "@gatherMoreCoins": {
+    "description": "Description about gathering coins and levels"
+  },
+  
+  "level": "等级",
+  "@level": {
+    "description": "Level text"
+  },
+  
+  "collection": "收藏",
+  "@collection": {
+    "description": "Collection section title"
+  },
+  
+  "you": "你",
+  "@you": {
+    "description": "You text"
+  },
+  
+  "become": "成为",
+  "@become": {
+    "description": "Become text"
+  },
+  
+  "plus": "PLUS+",
+  "@plus": {
+    "description": "Plus subscription text"
+  },
+  
+  "personal": "个人",
+  "@personal": {
+    "description": "Personal section title"
+  },
+  
+  "editProfile": "编辑资料",
+  "@editProfile": {
+    "description": "Edit profile button text"
+  },
+  
+  "savedPosts": "已保存帖子",
+  "@savedPosts": {
+    "description": "Saved posts section title"
+  },
+  
+  "languages": "语言",
+  "@languages": {
+    "description": "Languages setting title"
+  },
+  
+  "blockedUsers": "已屏蔽用户",
+  "@blockedUsers": {
+    "description": "Blocked users section title"
+  },
+  
+  "myQrCode": "我的二维码",
+  "@myQrCode": {
+    "description": "My QR code section title"
+  },
+  
+  "coinWallet": "硬币钱包",
+  "@coinWallet": {
+    "description": "Coin wallet section title"
+  },
+  
+  "privacy": "隐私",
+  "@privacy": {
+    "description": "Privacy section title"
+  },
+  
+  "whoCanSeePosts": "谁可以看到帖子",
+  "@whoCanSeePosts": {
+    "description": "Who can see posts privacy setting"
+  },
+  
+  "showMyFollowings": "显示我的关注",
+  "@showMyFollowings": {
+    "description": "Show my followings privacy setting"
+  },
+  
+  "showChatBtn": "显示聊天按钮",
+  "@showChatBtn": {
+    "description": "Show chat button privacy setting"
+  },
+  
+  "notifications": "通知",
+  "@notifications": {
+    "description": "Notifications section title"
+  },
+  
+  "general": "通用",
+  "@general": {
+    "description": "General section title"
+  },
+  
+  "postLikes": "帖子点赞",
+  "@postLikes": {
+    "description": "Post likes notification setting"
+  },
+  
+  "commentsOnPost": "帖子评论",
+  "@commentsOnPost": {
+    "description": "Comments on post notification setting"
+  },
+  
+  "mentions": "提及",
+  "@mentions": {
+    "description": "Mentions notification setting"
+  },
+  
+  "giftsReceived": "收到的礼物",
+  "@giftsReceived": {
+    "description": "Gifts received notification setting"
+  },
+  
+  "chatMessage": "聊天消息",
+  "@chatMessage": {
+    "description": "Chat message notification setting"
+  },
+  
+  "subscribeToPlus": "订阅Plus，享受无广告体验和个人资料验证图标。",
+  "@subscribeToPlus": {
+    "description": "Subscribe to plus description"
+  },
+  
+  "noAds": "无广告",
+  "@noAds": {
+    "description": "No ads feature text"
+  },
+  
+  "getVerified": "获得验证",
+  "@getVerified": {
+    "description": "Get verified feature text"
+  },
+  
+  "subscribeNow": "立即订阅",
+  "@subscribeNow": {
+    "description": "Subscribe now button text"
+  },
+  
+  "subscriptionTerms": "订阅将按计划自动续订，除非在当前周期结束前24小时内取消。你可以随时从应用商店/Play商店设置中管理或取消订阅。",
+  "@subscriptionTerms": {
+    "description": "Subscription terms and conditions"
+  },
+  
+  "userId": "用户ID",
+  "@userId": {
+    "description": "User ID field label"
+  },
+  
+  "profileImage": "个人资料图片",
+  "@profileImage": {
+    "description": "Profile image field label"
+  },
+  
+  "username": "用户名",
+  "@username": {
+    "description": "Username field label"
+  },
+  
+  "bio": "简介",
+  "@bio": {
+    "description": "Bio field label"
+  },
+  
+  "phoneNumber": "电话号码",
+  "@phoneNumber": {
+    "description": "Phone number field label"
+  },
+  
+  "links": "链接",
+  "@links": {
+    "description": "Links section title"
+  },
+  
+  "link": "链接",
+  "@link": {
+    "description": "Link text"
+  },
+  
+  "title": "标题",
+  "@title": {
+    "description": "Title field label"
+  },
+  
+  "addLink": "添加链接",
+  "@addLink": {
+    "description": "Add link button text"
+  },
+  
+  "editLink": "编辑链接",
+  "@editLink": {
+    "description": "Edit link button text"
+  },
+  
+  "edit": "编辑",
+  "@edit": {
+    "description": "Edit button text"
+  },
+  
+  "delete": "删除",
+  "@delete": {
+    "description": "Delete button text"
+  },
+  
+  "save": "保存",
+  "@save": {
+    "description": "Save button text"
+  },
+  
+  "share": "分享",
+  "@share": {
+    "description": "Share button text"
+  },
+  
+  "sharePost": "分享帖子",
+  "@sharePost": {
+    "description": "Share post button text"
+  },
+  
+  "pin": "置顶",
+  "@pin": {
+    "description": "Pin button text"
+  },
+  
+  "unpin": "取消置顶",
+  "@unpin": {
+    "description": "Unpin button text"
+  },
+  
+  "block": "屏蔽",
+  "@block": {
+    "description": "Block button text"
+  },
+  
+  "unBlock": "取消屏蔽",
+  "@unBlock": {
+    "description": "Unblock button text"
+  },
+  
+  "scanCodeToCheckProfile": "扫描此二维码查看个人资料",
+  "@scanCodeToCheckProfile": {
+    "description": "Scan QR code instruction"
+  },
+  
+  "balance": "余额",
+  "@balance": {
+    "description": "Balance text"
+  },
+  
+  "collected": "已收集",
+  "@collected": {
+    "description": "Collected coins text"
+  },
+  
+  "gifted": "已赠送",
+  "@gifted": {
+    "description": "Gifted coins text"
+  },
+  
+  "gif": "GIF",
+  "@gif": {
+    "description": "GIF text"
+  },
+  
+  "purchased": "已购买",
+  "@purchased": {
+    "description": "Purchased coins text"
+  },
+  
+  "coinShop": "硬币商店",
+  "@coinShop": {
+    "description": "Coin shop section title"
+  },
+  
+  "rechargeWallet": "充值钱包，给你喜欢的创作者发送礼物。",
+  "@rechargeWallet": {
+    "description": "Recharge wallet description"
+  },
+  
+  "purchase": "购买",
+  "@purchase": {
+    "description": "Purchase button text"
+  },
+  
+  "withdrawals": "提现",
+  "@withdrawals": {
+    "description": "Withdrawals section title"
+  },
+  
+  "requestWithdrawal": "申请提现",
+  "@requestWithdrawal": {
+    "description": "Request withdrawal button text"
+  },
+  
+  "pending": "待处理",
+  "@pending": {
+    "description": "Pending status text"
+  },
+  
+  "completed": "已完成",
+  "@completed": {
+    "description": "Completed status text"
+  },
+  
+  "rejected": "已拒绝",
+  "@rejected": {
+    "description": "Rejected status text"
+  },
+  
+  "coinBalance": "硬币余额",
+  "@coinBalance": {
+    "description": "Coin balance text"
+  },
+  
+  "estimatedValue": "预估价值",
+  "@estimatedValue": {
+    "description": "Estimated value text"
+  },
+  
+  "estimatedAmount": "预估金额",
+  "@estimatedAmount": {
+    "description": "Estimated amount text"
+  },
+  
+  "amount": "金额",
+  "@amount": {
+    "description": "Amount field label"
+  },
+  
+  "enterCoinAmount": "输入硬币数量..",
+  "@enterCoinAmount": {
+    "description": "Enter coin amount placeholder"
+  },
+  
+  "convertedAmount": "换算金额",
+  "@convertedAmount": {
+    "description": "Converted amount text"
+  },
+  
+  "createFeed": "创建动态",
+  "@createFeed": {
+    "description": "Create feed button text"
+  },
+  
+  "writeSomethingHere": "在此输入内容..",
+  "@writeSomethingHere": {
+    "description": "Write something placeholder"
+  },
+  
+  "mention": "提及",
+  "@mention": {
+    "description": "Mention text"
+  },
+  
+  "hashtags": "话题标签",
+  "@hashtags": {
+    "description": "Hashtags text"
+  },
+  
+  "location": "位置",
+  "@location": {
+    "description": "Location field label"
+  },
+  
+  "allowComments": "允许评论",
+  "@allowComments": {
+    "description": "Allow comments setting"
+  },
+  
+  "selectMusic": "选择音乐",
+  "@selectMusic": {
+    "description": "Select music button text"
+  },
+  
+  "explore": "探索",
+  "@explore": {
+    "description": "Explore section title"
+  },
+  
+  "categories": "分类",
+  "@categories": {
+    "description": "Categories section title"
+  },
+  
+  "saved": "已保存",
+  "@saved": {
+    "description": "Saved text"
+  },
+  
+  "preview": "预览",
+  "@preview": {
+    "description": "Preview button text"
+  },
+  
+  "changeCover": "更改封面",
+  "@changeCover": {
+    "description": "Change cover button text"
+  },
+  
+  "uploadNow": "立即上传",
+  "@uploadNow": {
+    "description": "Upload now button text"
+  },
+  
+  "discard": "丢弃",
+  "@discard": {
+    "description": "Discard button text"
+  },
+  
+  "done": "完成",
+  "@done": {
+    "description": "Done button text"
+  },
+  
+  "fontFamily": "字体",
+  "@fontFamily": {
+    "description": "Font family setting"
+  },
+  
+  "typeSomething": "输入内容...",
+  "@typeSomething": {
+    "description": "Type something placeholder"
+  },
+  
+  "users": "用户",
+  "@users": {
+    "description": "Users text"
+  },
+  
+  "user": "用户",
+  "@user": {
+    "description": "User text"
+  },
+  
+  "places": "地点",
+  "@places": {
+    "description": "Places text"
+  },
+  
+  "enterLiveStreamTitle": "输入直播标题...",
+  "@enterLiveStreamTitle": {
+    "description": "Enter live stream title placeholder"
+  },
+  
+  "startLive": "开始直播",
+  "@startLive": {
+    "description": "Start live button text"
+  },
+  
+  "stop": "停止",
+  "@stop": {
+    "description": "Stop button text"
+  },
+  
+  "startBattle": "开始对战",
+  "@startBattle": {
+    "description": "Start battle button text"
+  },
+  
+  "battleStartingIn": "对战即将开始",
+  "@battleStartingIn": {
+    "description": "Battle starting countdown text"
+  },
+  
+  "cancel": "取消",
+  "@cancel": {
+    "description": "Cancel button text"
+  },
+  
+  "yes": "是",
+  "@yes": {
+    "description": "Yes button text"
+  },
+  
+  "members": "成员",
+  "@members": {
+    "description": "Members text"
+  },
+  
+  "audience": "观众",
+  "@audience": {
+    "description": "Audience text"
+  },
+  
+  "invited": "已邀请",
+  "@invited": {
+    "description": "Invited text"
+  },
+  
+  "invite": "邀请",
+  "@invite": {
+    "description": "Invite button text"
+  },
+  
+  "coHosts": "共同主持人",
+  "@coHosts": {
+    "description": "Co-hosts text"
+  },
+  
+  "refuse": "拒绝",
+  "@refuse": {
+    "description": "Refuse button text"
+  },
+  
+  "accept": "接受",
+  "@accept": {
+    "description": "Accept button text"
+  },
+  
+  "host": "主持人",
+  "@host": {
+    "description": "Host text"
+  },
+  
+  "guest": "嘉宾",
+  "@guest": {
+    "description": "Guest text"
+  },
+  
+  "victory": "胜利",
+  "@victory": {
+    "description": "Victory text"
+  },
+  
+  "defeat": "失败",
+  "@defeat": {
+    "description": "Defeat text"
+  },
+  
+  "streamedFor": "直播时长",
+  "@streamedFor": {
+    "description": "Streamed for duration text"
+  },
+  
+  "followersGained": "新增粉丝",
+  "@followersGained": {
+    "description": "Followers gained text"
+  },
+  
+  "totalCoinsCollected": "总收集硬币",
+  "@totalCoinsCollected": {
+    "description": "Total coins collected text"
+  },
+  
+  "goHome": "返回首页",
+  "@goHome": {
+    "description": "Go home button text"
+  },
+  
+  "streamEnded": "直播结束！",
+  "@streamEnded": {
+    "description": "Stream ended notification"
+  },
+  
+  "yourStreamEnded": "你的直播已结束！",
+  "@yourStreamEnded": {
+    "description": "Your stream ended notification"
+  },
+  
+  "belowIsTheSummaryOfYourStream": "以下是你的直播总结！",
+  "@belowIsTheSummaryOfYourStream": {
+    "description": "Stream summary introduction text"
+  },
+  
+  "fromBattle": "来自对战",
+  "@fromBattle": {
+    "description": "From battle text"
+  },
+  
+  "live": "直播",
+  "@live": {
+    "description": "Live indicator text"
+  },
+  
+  "checkProfile": "查看资料",
+  "@checkProfile": {
+    "description": "Check profile button text"
+  },
+  
+  "youAreSendingCoinsTo": "你正在向{participant}发送硬币",
+  "@youAreSendingCoinsTo": {
+    "description": "Sending coins confirmation message",
+    "placeholders": {
+      "participant": {
+        "type": "String",
+        "description": "Name of the participant receiving coins"
+      }
+    }
+  },
+  
+  "youWillBeSentBackToMainView": "你将被返回主视图...",
+  "@youWillBeSentBackToMainView": {
+    "description": "Redirect countdown message"
+  },
+  
+  "streamEndedMinUserDescription": "直播已结束，因为需要至少{viewersCount}观众才能继续。",
+  "@streamEndedMinUserDescription": {
+    "description": "Stream ended due to minimum viewers message",
+    "placeholders": {
+      "viewersCount": {
+        "type": "int",
+        "description": "Minimum number of viewers required"
+      }
+    }
+  },
+  
+  "enterEmail": "请输入邮箱。邮箱字段为空。",
+  "@enterEmail": {
+    "description": "Enter email validation message"
+  },
+  
+  "enterAPassword": "请输入密码。密码字段为空。",
+  "@enterAPassword": {
+    "description": "Enter password validation message"
+  },
+  
+  "noUserFound": "未找到该邮箱的用户。请用此邮箱注册。",
+  "@noUserFound": {
+    "description": "No user found error message"
+  },
+  
+  "incorrectPassword": "该用户的密码不正确。",
+  "@incorrectPassword": {
+    "description": "Incorrect password error message"
+  },
+  
+  "weakPassword": "提供的密码太弱。",
+  "@weakPassword": {
+    "description": "Weak password error message"
+  },
+  
+  "accountExists": "该邮箱已注册账号。",
+  "@accountExists": {
+    "description": "Account exists error message"
+  },
+  
+  "fullNameEmpty": "请输入全名。全名字段为空。",
+  "@fullNameEmpty": {
+    "description": "Full name empty validation message"
+  },
+  
+  "usernameEmpty": "请输入用户名。用户名字段为空。",
+  "@usernameEmpty": {
+    "description": "Username empty validation message"
+  },
+  
+  "urlEmpty": "请输入URL链接。链接字段为空。",
+  "@urlEmpty": {
+    "description": "URL empty validation message"
+  },
+  
+  "validUrl": "请输入有效的URL链接",
+  "@validUrl": {
+    "description": "Valid URL validation message"
+  },
+  
+  "urlTitleEmpty": "请输入标题。标题字段为空。",
+  "@urlTitleEmpty": {
+    "description": "URL title empty validation message"
+  },
+  
+  "validUsernameEmpty": "请输入有效的用户名。",
+  "@validUsernameEmpty": {
+    "description": "Valid username validation message"
+  },
+  
+  "confirmPasswordEmpty": "请确认密码。确认密码字段为空。",
+  "@confirmPasswordEmpty": {
+    "description": "Confirm password empty validation message"
+  },
+  
+  "passwordMismatch": "密码和确认密码不匹配。",
+  "@passwordMismatch": {
+    "description": "Password mismatch validation message"
+  },
+  
+  "invalidEmail": "邮箱不正确。请输入有效邮箱。",
+  "@invalidEmail": {
+    "description": "Invalid email validation message"
+  },
+  
+  "verificationLinkSent": "验证链接已发送至你的邮箱。请验证链接以登录。",
+  "@verificationLinkSent": {
+    "description": "Verification link sent message"
+  },
+  
+  "verifyEmailFirst": "请先验证邮箱，然后登录。",
+  "@verifyEmailFirst": {
+    "description": "Verify email first message"
+  },
+  
+  "deleteLinkTitle": "删除链接？",
+  "@deleteLinkTitle": {
+    "description": "Delete link confirmation title"
+  },
+  
+  "phoneCode": "电话代码",
+  "@phoneCode": {
+    "description": "Phone code field label"
+  },
+  
+  "noData": "未找到数据",
+  "@noData": {
+    "description": "No data found message"
+  },
+  
+  "deleteLinkDescription": "确定删除此链接吗？此操作无法撤销。",
+  "@deleteLinkDescription": {
+    "description": "Delete link confirmation description"
+  },
+  
+  "postIsBeginUploading": "正在上传帖子...",
+  "@postIsBeginUploading": {
+    "description": "Post uploading progress message"
+  },
+  
+  "storyIsBeginUploading": "正在上传故事...",
+  "@storyIsBeginUploading": {
+    "description": "Story uploading progress message"
+  },
+  
+  "postUploadSuccessfully": "帖子上传成功。",
+  "@postUploadSuccessfully": {
+    "description": "Post upload success message"
+  },
+  
+  "storyUploadSuccess": "故事上传成功。",
+  "@storyUploadSuccess": {
+    "description": "Story upload success message"
+  },
+  
+  "uploadingFailed": "上传失败。",
+  "@uploadingFailed": {
+    "description": "Upload failed error message"
+  },
+  
+  "addFilter": "添加滤镜",
+  "@addFilter": {
+    "description": "Add filter button text"
+  },
+  
+  "applyAll": "应用到全部",
+  "@applyAll": {
+    "description": "Apply to all button text"
+  },
+  
+  "anErrorOccurredWhileApplyingTheVideoFilter": "应用视频滤镜时出错。",
+  "@anErrorOccurredWhileApplyingTheVideoFilter": {
+    "description": "Video filter error message"
+  },
+  
+  "anErrorOccurredWhileCompressVideo": "压缩视频时出错。",
+  "@anErrorOccurredWhileCompressVideo": {
+    "description": "Video compression error message"
+  },
+  
+  "deletePostTitle": "删除帖子？",
+  "@deletePostTitle": {
+    "description": "Delete post confirmation title"
+  },
+  
+  "deletePostMessage": "确定删除此帖子吗？删除后将无法恢复。",
+  "@deletePostMessage": {
+    "description": "Delete post confirmation message"
+  },
+  
+  "postPinned": "你的帖子已置顶。",
+  "@postPinned": {
+    "description": "Post pinned success message"
+  },
+  
+  "postUnpinned": "你的帖子已取消置顶。",
+  "@postUnpinned": {
+    "description": "Post unpinned success message"
+  },
+  
+  "pinLimitExceeded": "你最多只能置顶{pinCount}个帖子。",
+  "@pinLimitExceeded": {
+    "description": "Pin limit exceeded message",
+    "placeholders": {
+      "pinCount": {
+        "type": "int",
+        "description": "Maximum number of posts that can be pinned"
+      }
+    }
+  },
+  
+  "pinLimitExceededForComment": "你最多只能置顶{pinCommentCount}条评论。",
+  "@pinLimitExceededForComment": {
+    "description": "Comment pin limit exceeded message",
+    "placeholders": {
+      "pinCommentCount": {
+        "type": "int",
+        "description": "Maximum number of comments that can be pinned"
+      }
+    }
+  },
+  
+  "resetPasswordLinkSent": "重置密码链接已发送至你的邮箱。请使用它重置密码。",
+  "@resetPasswordLinkSent": {
+    "description": "Reset password link sent message"
+  },
+  
+  "copyrightInfringement": "版权侵权",
+  "@copyrightInfringement": {
+    "description": "Copyright infringement report reason"
+  },
+  
+  "hateSpeech": "仇恨言论",
+  "@hateSpeech": {
+    "description": "Hate speech report reason"
+  },
+  
+  "harassmentOrBullying": "骚扰或霸凌",
+  "@harassmentOrBullying": {
+    "description": "Harassment or bullying report reason"
+  },
+  
+  "violenceOrThreats": "暴力或威胁",
+  "@violenceOrThreats": {
+    "description": "Violence or threats report reason"
+  },
+  
+  "nudityOrSexualContent": "裸露或色情内容",
+  "@nudityOrSexualContent": {
+    "description": "Nudity or sexual content report reason"
+  },
+  
+  "terrorismOrExtremistContent": "恐怖主义或极端内容",
+  "@terrorismOrExtremistContent": {
+    "description": "Terrorism or extremist content report reason"
+  },
+  
+  "scamsOrFraud": "诈骗或欺诈",
+  "@scamsOrFraud": {
+    "description": "Scams or fraud report reason"
+  },
+  
+  "spam": "垃圾信息",
+  "@spam": {
+    "description": "Spam report reason"
+  },
+  
+  "impersonation": "冒充他人",
+  "@impersonation": {
+    "description": "Impersonation report reason"
+  },
+  
+  "misinformation": "虚假信息",
+  "@misinformation": {
+    "description": "Misinformation report reason"
+  },
+  
+  "reason": "原因",
+  "@reason": {
+    "description": "Reason field label"
+  },
+  
+  "provideReportReason": "请提供详细的举报原因。",
+  "@provideReportReason": {
+    "description": "Provide report reason instruction"
+  },
+  
+  "reportSubmitted": "举报提交成功。",
+  "@reportSubmitted": {
+    "description": "Report submitted success message"
+  },
+  
+  "blockUser": "屏蔽{username}！",
+  "@blockUser": {
+    "description": "Block user confirmation title",
+    "placeholders": {
+      "username": {
+        "type": "String",
+        "description": "Username of the user to be blocked"
+      }
+    }
+  },
+  
+  "unblockUser": "取消屏蔽{username}！",
+  "@unblockUser": {
+    "description": "Unblock user confirmation title",
+    "placeholders": {
+      "username": {
+        "type": "String",
+        "description": "Username of the user to be unblocked"
+      }
+    }
+  },
+  
+  "blockUserConfirmation": "确定屏蔽此用户吗？你将无法看到他们的粉丝或关注，他们也无法查看你的资料、照片或帖子。屏蔽后，此用户将无法与你聊天，你也无法与他们聊天。",
+  "@blockUserConfirmation": {
+    "description": "Block user confirmation message"
+  },
+  
+  "unblockUserConfirmation": "取消屏蔽后，此用户可以再次与你聊天，你也可以与他们聊天。他们将能够查看你的资料、照片和帖子，你也可以查看他们的粉丝和关注。",
+  "@unblockUserConfirmation": {
+    "description": "Unblock user confirmation message"
+  },
+  
+  "youAreBlockThisUser": "你已屏蔽此用户",
+  "@youAreBlockThisUser": {
+    "description": "You are blocking this user message"
+  },
+  
+  "thisUserIsFreeze": "此用户已被冻结",
+  "@thisUserIsFreeze": {
+    "description": "This user is frozen message"
+  },
+  
+  "deleteCommentTitle": "删除评论！",
+  "@deleteCommentTitle": {
+    "description": "Delete comment confirmation title"
+  },
+  
+  "deleteReplyCommentTitle": "删除回复评论！",
+  "@deleteReplyCommentTitle": {
+    "description": "Delete reply comment confirmation title"
+  },
+  
+  "deleteCommentMessage": "确定删除此评论吗？此操作无法撤销。",
+  "@deleteCommentMessage": {
+    "description": "Delete comment confirmation message"
+  },
+  
+  "deleteAccountMessage": "确定删除账号吗？所有数据将被删除，且无法恢复！",
+  "@deleteAccountMessage": {
+    "description": "Delete account confirmation message"
+  },
+  
+  "proceedConfirmation": "确定继续吗？",
+  "@proceedConfirmation": {
+    "description": "Proceed confirmation message"
+  },
+  
+  "logoutConfirmation": "确定退出吗？你需要重新登录以访问账号。",
+  "@logoutConfirmation": {
+    "description": "Logout confirmation message"
+  },
+  
+  "logoutTitle": "退出！",
+  "@logoutTitle": {
+    "description": "Logout confirmation title"
+  },
+  
+  "deleteYourAccount": "删除你的账号！",
+  "@deleteYourAccount": {
+    "description": "Delete account confirmation title"
+  },
+  
+  "noContentMessage": "暂无内容可显示。",
+  "@noContentMessage": {
+    "description": "No content available message"
+  },
+  
+  "music": "音乐",
+  "@music": {
+    "description": "Music text"
+  },
+  
+  "discardEditsTitle": "放弃编辑？",
+  "@discardEditsTitle": {
+    "description": "Discard edits confirmation title"
+  },
+  
+  "startAgainTitle": "重新开始？",
+  "@startAgainTitle": {
+    "description": "Start again confirmation title"
+  },
+  
+  "startAgain": "重新开始",
+  "@startAgain": {
+    "description": "Start again button text"
+  },
+  
+  "discardEditsMessage": "如果现在返回，你将丢失所有编辑内容。",
+  "@discardEditsMessage": {
+    "description": "Discard edits confirmation message"
+  },
+  
+  "startAgainMessage": "如果现在返回，你将丢失此草稿",
+  "@startAgainMessage": {
+    "description": "Start again confirmation message"
+  },
+  
+  "discover": "发现",
+  "@discover": {
+    "description": "Discover section title"
+  },
+  
+  "noLocationFound": "未找到位置。",
+  "@noLocationFound": {
+    "description": "No location found message"
+  },
+  
+  "startSearchingLocation": "开始搜索位置。",
+  "@startSearchingLocation": {
+    "description": "Start searching location instruction"
+  },
+  
+  "only": "仅",
+  "@only": {
+    "description": "Only text"
+  },
+  
+  "currentValue": "当前值",
+  "@currentValue": {
+    "description": "Current value text"
+  },
+  
+  "accountDetails": "账号详情",
+  "@accountDetails": {
+    "description": "Account details section title"
+  },
+  
+  "selectGateway": "选择入口",
+  "@selectGateway": {
+    "description": "Select gateway instruction"
+  },
+  
+  "youCanNotEnterMoreThanEtc": "你不能输入超过{coin}硬币！",
+  "@youCanNotEnterMoreThanEtc": {
+    "description": "Cannot enter more coins message",
+    "placeholders": {
+      "coin": {
+        "type": "int",
+        "description": "Maximum number of coins allowed"
+      }
+    }
+  },
+  
+  "redeemGatewayNotFound": "未找到兑换入口。",
+  "@redeemGatewayNotFound": {
+    "description": "Redeem gateway not found error message"
+  },
+  
+  "recordUpToSeconds": "最多录制{second}秒。",
+  "@recordUpToSeconds": {
+    "description": "Recording time limit message",
+    "placeholders": {
+      "second": {
+        "type": "int",
+        "description": "Maximum recording time in seconds"
+      }
+    }
+  },
+  
+  "cameraMicrophonePermissionTitle": "允许相机和麦克风访问",
+  "@cameraMicrophonePermissionTitle": {
+    "description": "Camera and microphone permission request title"
+  },
+  
+  "cameraMicrophonePermissionDescription": "要拍照、录制视频和使用语音功能，{appName}需要访问你的相机和麦克风。请在设备设置中授予权限。",
+  "@cameraMicrophonePermissionDescription": {
+    "description": "Camera and microphone permission request description",
+    "placeholders": {
+      "appName": {
+        "type": "String",
+        "description": "Name of the application"
+      }
+    }
+  },
+  
+  "openSetting": "打开设置",
+  "@openSetting": {
+    "description": "Open setting button text"
+  },
+  
+  "deleteStoryTitle": "删除故事？",
+  "@deleteStoryTitle": {
+    "description": "Delete story confirmation title"
+  },
+  
+  "deleteStoryMessage": "确定删除此故事吗？",
+  "@deleteStoryMessage": {
+    "description": "Delete story confirmation message"
+  },
+  
+  "deleteTextConfirmation": "确定删除此文本吗？",
+  "@deleteTextConfirmation": {
+    "description": "Delete text confirmation message"
+  },
+  
+  "musicDownloadFailed": "音乐下载失败。",
+  "@musicDownloadFailed": {
+    "description": "Music download failed error message"
+  },
+  
+  "viewMore": "查看更多",
+  "@viewMore": {
+    "description": "View more button text"
+  },
+  
+  "downloadCompletedSuccessfully": "下载成功完成！",
+  "@downloadCompletedSuccessfully": {
+    "description": "Download completed success message"
+  },
+  
+  "downloadHasStarted": "下载已开始...",
+  "@downloadHasStarted": {
+    "description": "Download started progress message"
+  },
+  
+  "userNotFound": "未找到用户。",
+  "@userNotFound": {
+    "description": "User not found error message"
+  },
+  
+  "deleteMessageTitle": "删除消息？",
+  "@deleteMessageTitle": {
+    "description": "Delete message confirmation title"
+  },
+  
+  "deleteChatUserTitle": "删除{userName}？",
+  "@deleteChatUserTitle": {
+    "description": "Delete chat user confirmation title",
+    "placeholders": {
+      "userName": {
+        "type": "String",
+        "description": "Name of the user to be deleted from chat"
+      }
+    }
+  },
+  
+  "deleteChatUserDescription": "删除此用户后，你将无法恢复聊天记录。",
+  "@deleteChatUserDescription": {
+    "description": "Delete chat user confirmation description"
+  },
+  
+  "deleteMessageDescription": "此消息仅对你删除。对方仍可看到。确定继续吗？",
+  "@deleteMessageDescription": {
+    "description": "Delete message confirmation description"
+  },
+  
+  "sendMedia": "发送媒体",
+  "@sendMedia": {
+    "description": "Send media button text"
+  },
+  
+  "selectMedia": "选择媒体",
+  "@selectMedia": {
+    "description": "Select media button text"
+  },
+  
+  "video": "视频",
+  "@video": {
+    "description": "Video media type text"
+  },
+  
+  "image": "图片",
+  "@image": {
+    "description": "Image media type text"
+  },
+  
+  "youReceivedAGift": "你收到了一份礼物！",
+  "@youReceivedAGift": {
+    "description": "Gift received notification message"
+  },
+  
+  "youSentAGift": "你已发送礼物！",
+  "@youSentAGift": {
+    "description": "Gift sent confirmation message"
+  },
+  
+  "enableMicrophoneAccessTitle": "启用麦克风访问",
+  "@enableMicrophoneAccessTitle": {
+    "description": "Enable microphone access permission title"
+  },
+  
+  "enableCameraAndMicrophoneAccessTitle": "启用相机和麦克风访问",
+  "@enableCameraAndMicrophoneAccessTitle": {
+    "description": "Enable camera and microphone access permission title"
+  },
+  
+  "enablePhotoAccessTitle": "启用照片和视频访问",
+  "@enablePhotoAccessTitle": {
+    "description": "Enable photo access permission title"
+  },
+  
+  "enablePhotoAccessDescription": "要分享照片和视频，{appName}需要访问设备存储。",
+  "@enablePhotoAccessDescription": {
+    "description": "Enable photo access permission description",
+    "placeholders": {
+      "appName": {
+        "type": "String",
+        "description": "Name of the application"
+      }
+    }
+  },
+  
+  "enableCameraAndMicrophoneAccessDescription": "你需要在设置中启用相机和麦克风访问才能发送照片或视频消息。",
+  "@enableCameraAndMicrophoneAccessDescription": {
+    "description": "Enable camera and microphone access permission description"
+  },
+  
+  "enableMicrophoneAccessDescription": "你需要在设置中启用麦克风访问才能发送语音消息。",
+  "@enableMicrophoneAccessDescription": {
+    "description": "Enable microphone access permission description"
+  },
+  
+  "settingsButton": "设置",
+  "@settingsButton": {
+    "description": "Settings button text"
+  },
+  
+  "deleteForYou": "仅对你删除",
+  "@deleteForYou": {
+    "description": "Delete for you option text"
+  },
+  
+  "unSend": "撤回",
+  "@unSend": {
+    "description": "Unsend message option text"
+  },
+  
+  "shareLimitMessage": "你最多可以分享到{shareChatLimit}个聊天。",
+  "@shareLimitMessage": {
+    "description": "Share limit message",
+    "placeholders": {
+      "shareChatLimit": {
+        "type": "int",
+        "description": "Maximum number of chats to share with"
+      }
+    }
+  },
+  
+  "chatRequestMessage": "{chatUserName}想与你聊天。如果愿意，请批准。",
+  "@chatRequestMessage": {
+    "description": "Chat request message",
+    "placeholders": {
+      "chatUserName": {
+        "type": "String",
+        "description": "Name of the user requesting to chat"
+      }
+    }
+  },
+  
+  "cannotMessageBlockedUser": "除非取消屏蔽，否则你无法向此账号发送消息。",
+  "@cannotMessageBlockedUser": {
+    "description": "Cannot message blocked user error message"
+  },
+  
+  "youBlockedUser": "你已屏蔽{blockUserName} 除非取消屏蔽，否则你无法向此账号发送消息。",
+  "@youBlockedUser": {
+    "description": "You blocked user message",
+    "placeholders": {
+      "blockUserName": {
+        "type": "String",
+        "description": "Name of the blocked user"
+      }
+    }
+  },
+  
+  "youAreBlockedByThisUser": "你被此用户屏蔽。",
+  "@youAreBlockedByThisUser": {
+    "description": "You are blocked by user message"
+  },
+  
+  "copiedToClipboard": "已复制到剪贴板。",
+  "@copiedToClipboard": {
+    "description": "Copied to clipboard success message"
+  },
+  
+  "messageSent": "消息已发送",
+  "@messageSent": {
+    "description": "Message sent confirmation"
+  },
+  
+  "storyUnavailable": "故事不可用",
+  "@storyUnavailable": {
+    "description": "Story unavailable message"
+  },
+  
+  "deleteMusicTitle": "删除音乐？",
+  "@deleteMusicTitle": {
+    "description": "Delete music confirmation title"
+  },
+  
+  "deleteMusicMessage": "确定删除此音乐吗？此操作无法撤销。",
+  "@deleteMusicMessage": {
+    "description": "Delete music confirmation message"
+  },
+  
+  "sessionExpiredTitle": "会话过期 – 已在其他设备登录",
+  "@sessionExpiredTitle": {
+    "description": "Session expired notification title"
+  },
+  
+  "sessionExpiredMessage": "出于安全原因，{appName}每个账号仅允许一个活动会话。看起来你已使用同一邮箱在其他设备登录。为保护账号，我们已自动从此设备退出。如果这不是你的操作，请重新登录。如需更改密码，可在登录界面操作。",
+  "@sessionExpiredMessage": {
+    "description": "Session expired notification message",
+    "placeholders": {
+      "appName": {
+        "type": "String",
+        "description": "Name of the application"
+      }
+    }
+  },
+  
+  "freezeTitle": "你的账号已被冻结",
+  "@freezeTitle": {
+    "description": "Account frozen notification title"
+  },
+  
+  "freezeAccountSubject": "申请解冻账号",
+  "@freezeAccountSubject": {
+    "description": "Email subject for account unfreeze request"
+  },
+  
+  "freezeDescription": "很抱歉，你的账号已被暂时冻结。可能是由于异常活动或政策问题。为保障安全，你的账号已被暂停。在问题解决前，你将无法使用应用。如需解冻或了解更多信息，请联系我们的支持团队{supportMail}。我们将尽力帮助你尽快恢复使用。感谢你的耐心和理解。",
+  "@freezeDescription": {
+    "description": "Account frozen notification description",
+    "placeholders": {
+      "supportMail": {
+        "type": "String",
+        "description": "Support email address"
+      }
+    }
+  },
+  
+  "textRejectedAndContainsSuchThings": "文本因包含以下内容被拒绝：",
+  "@textRejectedAndContainsSuchThings": {
+    "description": "Text rejected message prefix"
+  },
+  
+  "mediaRejectedAndContainsSuchThings": "媒体因包含以下内容被拒绝：",
+  "@mediaRejectedAndContainsSuchThings": {
+    "description": "Media rejected message prefix"
+  },
+  
+  "restrictUserRequests": "限制用户加入请求。",
+  "@restrictUserRequests": {
+    "description": "Restrict user requests setting"
+  },
+  
+  "endStreamTitle": "结束此直播！",
+  "@endStreamTitle": {
+    "description": "End stream confirmation title"
+  },
+  
+  "endStreamMessage": "确定结束此直播吗？",
+  "@endStreamMessage": {
+    "description": "End stream confirmation message"
+  },
+  
+  "stopBattleTitle": "结束对战？",
+  "@stopBattleTitle": {
+    "description": "Stop battle confirmation title"
+  },
+  
+  "stopBattleDescription": "确定停止对战吗？此操作无法撤销。",
+  "@stopBattleDescription": {
+    "description": "Stop battle confirmation description"
+  },
+  
+  "requestTitle": "暂无加入请求",
+  "@requestTitle": {
+    "description": "No join requests empty state title"
+  },
+  
+  "requestDescription": "查看并管理观众加入直播的请求。",
+  "@requestDescription": {
+    "description": "No join requests empty state description"
+  },
+  
+  "audienceListEmptyTitle": "暂无观众",
+  "@audienceListEmptyTitle": {
+    "description": "No viewers empty state title"
+  },
+  
+  "audienceListEmptyDescription": "观众加入直播后将显示在此。",
+  "@audienceListEmptyDescription": {
+    "description": "No viewers empty state description"
+  },
+  
+  "invitedListEmptyTitle": "未邀请任何人",
+  "@invitedListEmptyTitle": {
+    "description": "No invited users empty state title"
+  },
+  
+  "invitedListEmptyDescription": "你尚未邀请任何人。受邀用户将列在此处。",
+  "@invitedListEmptyDescription": {
+    "description": "No invited users empty state description"
+  },
+  
+  "coHostListEmptyTitle": "暂无共同主持人",
+  "@coHostListEmptyTitle": {
+    "description": "No co-hosts empty state title"
+  },
+  
+  "coHostListEmptyDescription": "共同主持人接受邀请后将显示在此。",
+  "@coHostListEmptyDescription": {
+    "description": "No co-hosts empty state description"
+  },
+  
+  "sendingCoinsMessage": "你正在向上述用户发送硬币。",
+  "@sendingCoinsMessage": {
+    "description": "Sending coins message"
+  },
+  
+  "noLivestreamsTitle": "暂无直播",
+  "@noLivestreamsTitle": {
+    "description": "No livestreams empty state title"
+  },
+  
+  "noLivestreamsDescription": "有人开始直播后将显示在此。",
+  "@noLivestreamsDescription": {
+    "description": "No livestreams empty state description"
+  },
+  
+  "noUserReelsTitle": "暂无短视频",
+  "@noUserReelsTitle": {
+    "description": "No user reels empty state title"
+  },
+  
+  "noUserReelsDescription": "该用户尚未发布任何短视频。",
+  "@noUserReelsDescription": {
+    "description": "No user reels empty state description"
+  },
+  
+  "noMyPostsTitle": "你尚未分享任何帖子",
+  "@noMyPostsTitle": {
+    "description": "No my posts empty state title"
+  },
+  
+  "noMyPostsDescription": "开始发帖，与社区分享你的时刻。",
+  "@noMyPostsDescription": {
+    "description": "No my posts empty state description"
+  },
+  
+  "noUserPostsTitle": "暂无帖子",
+  "@noUserPostsTitle": {
+    "description": "No user posts empty state title"
+  },
+  
+  "noUserPostsDescription": "该用户尚未分享任何帖子。",
+  "@noUserPostsDescription": {
+    "description": "No user posts empty state description"
+  },
+  
+  "chatListEmptyTitle": "开始聊天",
+  "@chatListEmptyTitle": {
+    "description": "Chat list empty state title"
+  },
+  
+  "chatListEmptyDescription": "当你开始与某人聊天时，聊天记录将显示在此。",
+  "@chatListEmptyDescription": {
+    "description": "Chat list empty state description"
+  },
+  
+  "chatRequestEmptyTitle": "暂无请求",
+  "@chatRequestEmptyTitle": {
+    "description": "Chat request empty state title"
+  },
+  
+  "chatRequestEmptyDescription": "当有人向你发送消息时，新聊天请求将显示在此。",
+  "@chatRequestEmptyDescription": {
+    "description": "Chat request empty state description"
+  },
+  
+  "joinRequestSentDescription": "你的加入直播请求正在等待批准。",
+  "@joinRequestSentDescription": {
+    "description": "Join request sent description"
+  },
+  
+  "joinedTheStream": "已加入直播",
+  "@joinedTheStream": {
+    "description": "Joined the stream message"
+  },
+  
+  "join": "加入",
+  "@join": {
+    "description": "Join button text"
+  },
+  
+  "wantsYouToBeEtc": "希望你在直播中",
+  "@wantsYouToBeEtc": {
+    "description": "Invitation to join live video message"
+  },
+  
+  "requestingToJoinTheStream": "请求加入直播。",
+  "@requestingToJoinTheStream": {
+    "description": "Requesting to join stream message"
+  },
+  
+  "requestDeclinedByHost": "主持人已拒绝你的加入请求。",
+  "@requestDeclinedByHost": {
+    "description": "Request declined by host message"
+  },
+  
+  "requestJoinToHost": "你的加入请求已发送给主持人。",
+  "@requestJoinToHost": {
+    "description": "Request sent to host message"
+  },
+  
+  "exitLiveStream": "退出直播？",
+  "@exitLiveStream": {
+    "description": "Exit live stream confirmation question"
+  },
+  
+  "ifYouCheckThisProfileEtc": "如果查看此资料，你将退出直播。",
+  "@ifYouCheckThisProfileEtc": {
+    "description": "Exit live stream warning message"
+  },
+  
+  "cannotLeaveDuringBattle": "对战中无法退出直播。",
+  "@cannotLeaveDuringBattle": {
+    "description": "Cannot leave during battle message"
+  },
+  
+  "getBack": "返回",
+  "@getBack": {
+    "description": "Get back button text"
+  },
+  
+  "exitLiveStreamTitle": "退出直播？",
+  "@exitLiveStreamTitle": {
+    "description": "Exit live stream confirmation title"
+  },
+  
+  "exitLiveStreamDescription": "确定离开直播吗？如果直播已结束，你将无法再次加入。",
+  "@exitLiveStreamDescription": {
+    "description": "Exit live stream confirmation description"
+  },
+  
+  "scanQrCode": "扫描二维码",
+  "@scanQrCode": {
+    "description": "Scan QR code button text"
+  },
+  
+  "scanQrProfileSearch": "扫描你想搜索的资料二维码。",
+  "@scanQrProfileSearch": {
+    "description": "Scan QR profile search instruction"
+  },
+  
+  "uploadFromGallery": "从相册上传",
+  "@uploadFromGallery": {
+    "description": "Upload from gallery button text"
+  },
+  
+  "reelsEmptyTitle": "暂无内容可观看",
+  "@reelsEmptyTitle": {
+    "description": "Reels empty state title"
+  },
+  
+  "reelsEmptyDescription": "新内容分享后将显示在此。",
+  "@reelsEmptyDescription": {
+    "description": "Reels empty state description"
+  },
+  
+  "searchPageEmptyTitle": "暂无内容可显示",
+  "@searchPageEmptyTitle": {
+    "description": "Search page empty state title"
+  },
+  
+  "searchPageEmptyDescription": "在上方搜索栏输入关键词探索内容。",
+  "@searchPageEmptyDescription": {
+    "description": "Search page empty state description"
+  },
+  
+  "km": "公里",
+  "@km": {
+    "description": "Kilometers abbreviation"
+  },
+  
+  "qrCodeMessage": "一位来自波特兰的艺术家。我从自然和城市生活中汲取灵感。让我们联系并创造美好的事物！🌿🖌️",
+  "@qrCodeMessage": {
+    "description": "QR code profile message example"
+  },
+  
+  "videoPathNotFound": "未找到视频路径。",
+  "@videoPathNotFound": {
+    "description": "Video path not found error message"
+  },
+  
+  "activityLikedPost": "点赞了你的帖子",
+  "@activityLikedPost": {
+    "description": "Activity notification for liked post"
+  },
+  
+  "commentHasBeenLiked": "点赞了你的评论。",
+  "@commentHasBeenLiked": {
+    "description": "Activity notification for liked comment"
+  },
+  
+  "activityCommentedPost": "评论了你的帖子：{commentDescription}",
+  "@activityCommentedPost": {
+    "description": "Activity notification for commented post",
+    "placeholders": {
+      "commentDescription": {
+        "type": "String",
+        "description": "The comment text"
+      }
+    }
+  },
+  
+  "activityGIFComment": "用GIF评论了你的帖子。",
+  "@activityGIFComment": {
+    "description": "Activity notification for GIF comment"
+  },
+  
+  "activityReplyingToComment": "{username}回复了你的评论：{commentDescription}",
+  "@activityReplyingToComment": {
+    "description": "Activity notification for reply to comment",
+    "placeholders": {
+      "username": {
+        "type": "String",
+        "description": "Username who replied"
+      },
+      "commentDescription": {
+        "type": "String",
+        "description": "The reply text"
+      }
+    }
+  },
+  
+  "notifyMentionedInPost": "在帖子中提及了你",
+  "@notifyMentionedInPost": {
+    "description": "Notification for being mentioned in post"
+  },
+  
+  "notifyMentionedInComment": "在评论中提及了你",
+  "@notifyMentionedInComment": {
+    "description": "Notification for being mentioned in comment"
+  },
+  
+  "notifyStartedFollowing": "开始关注你",
+  "@notifyStartedFollowing": {
+    "description": "Notification for new follower"
+  },
+  
+  "notifyReplyMentionedInComment": "在评论中回复提及了你：{commentDescription}",
+  "@notifyReplyMentionedInComment": {
+    "description": "Notification for being mentioned in reply",
+    "placeholders": {
+      "commentDescription": {
+        "type": "String",
+        "description": "The reply text"
+      }
+    }
+  },
+  
+  "activitySentGift": "给你发送了礼物",
+  "@activitySentGift": {
+    "description": "Activity notification for gift received"
+  },
+  
+  "postCommentEmptyTitle": "暂无评论",
+  "@postCommentEmptyTitle": {
+    "description": "Post comments empty state title"
+  },
+  
+  "postCommentEmptyDescription": "此帖子暂无评论。加入讨论，分享你的想法。",
+  "@postCommentEmptyDescription": {
+    "description": "Post comments empty state description"
+  },
+  
+  "postSentSuccessfully": "帖子发送成功",
+  "@postSentSuccessfully": {
+    "description": "Post sent success message"
+  },
+  
+  "searchGiphy": "搜索{brandName}",
+  "@searchGiphy": {
+    "description": "Search Giphy placeholder",
+    "placeholders": {
+      "brandName": {
+        "type": "String",
+        "description": "Brand name for search"
+      }
+    }
+  },
+  
+  "nearbyReelsPermissionTitle": "发现附近的短视频",
+  "@nearbyReelsPermissionTitle": {
+    "description": "Nearby reels location permission title"
+  },
+  
+  "nearbyReelsPermissionDescription": "允许位置访问，探索附近人分享的短视频。",
+  "@nearbyReelsPermissionDescription": {
+    "description": "Nearby reels location permission description"
+  },
+  
+  "locationServicesDisabledTitle": "位置服务仍被禁用",
+  "@locationServicesDisabledTitle": {
+    "description": "Location services disabled notification title"
+  },
+  
+  "locationServicesDisabledDescription": "要查看附近的短视频，请在设备设置中启用位置服务。",
+  "@locationServicesDisabledDescription": {
+    "description": "Location services disabled notification description"
+  },
+  
+  "seePlacesNearYou": "查看附近地点。",
+  "@seePlacesNearYou": {
+    "description": "See places near you instruction"
+  },
+  
+  "turnOnLocationServicesMessage": "要包含附近地点，请启用位置服务。",
+  "@turnOnLocationServicesMessage": {
+    "description": "Turn on location services instruction message"
+  },
+  
+  "turnOnLocationServicesButton": "启用位置服务",
+  "@turnOnLocationServicesButton": {
+    "description": "Turn on location services button text"
+  },
+  
+  "nothingToShowHere": "暂无内容",
+  "@nothingToShowHere": {
+    "description": "Nothing to show here message"
+  },
+  
+  "userHidFollowings": "该用户选择不显示关注列表。",
+  "@userHidFollowings": {
+    "description": "User hidden followings message"
+  },
+  
+  "blockListEmptyTitle": "未屏蔽用户",
+  "@blockListEmptyTitle": {
+    "description": "Block list empty state title"
+  },
+  
+  "blockListEmptyDescription": "你屏蔽的用户将显示在此。目前未屏蔽任何人。",
+  "@blockListEmptyDescription": {
+    "description": "Block list empty state description"
+  },
+  
+  "redeemMinCoinDescription": "你需要达到最低硬币数量才能兑换。",
+  "@redeemMinCoinDescription": {
+    "description": "Redeem minimum coin requirement description"
+  },
+  
+  "userListEmptyTitle": "未找到用户",
+  "@userListEmptyTitle": {
+    "description": "User list empty state title"
+  },
+  
+  "userListEmptyDescription": "用户可用时将显示在此。",
+  "@userListEmptyDescription": {
+    "description": "User list empty state description"
+  },
+  
+  "freeze": "冻结",
+  "@freeze": {
+    "description": "Freeze action text"
+  },
+  
+  "unFreeze": "解冻",
+  "@unFreeze": {
+    "description": "Unfreeze action text"
+  },
+  
+  "profileTemporarilyFrozen": "此资料因违反政策或可疑活动被暂时冻结。审核完成前访问受限。",
+  "@profileTemporarilyFrozen": {
+    "description": "Profile temporarily frozen message"
+  },
+  
+  "profileUnavailable": "资料不可用",
+  "@profileUnavailable": {
+    "description": "Profile unavailable message"
+  },
+  
+  "admin": "管理员",
+  "@admin": {
+    "description": "Admin role text"
+  },
+  
+  "days": "天",
+  "@days": {
+    "description": "Days plural text"
+  },
+  
+  "weeks": "周",
+  "@weeks": {
+    "description": "Weeks plural text"
+  },
+  
+  "months": "月",
+  "@months": {
+    "description": "Months plural text"
+  },
+  
+  "years": "年",
+  "@years": {
+    "description": "Years plural text"
+  },
+  
+  "day": "天",
+  "@day": {
+    "description": "Day singular text"
+  },
+  
+  "week": "周",
+  "@week": {
+    "description": "Week singular text"
+  },
+  
+  "month": "月",
+  "@month": {
+    "description": "Month singular text"
+  },
+  
+  "year": "年",
+  "@year": {
+    "description": "Year singular text"
+  },
+  
+  "lifetime": "终身",
+  "@lifetime": {
+    "description": "Lifetime subscription period"
+  },
+  
+  "annual": "年度",
+  "@annual": {
+    "description": "Annual subscription period"
+  },
+  
+  "sixMonth": "6个月",
+  "@sixMonth": {
+    "description": "Six month subscription period"
+  },
+  
+  "threeMonth": "3个月",
+  "@threeMonth": {
+    "description": "Three month subscription period"
+  },
+  
+  "twoMonth": "2个月",
+  "@twoMonth": {
+    "description": "Two month subscription period"
+  },
+  
+  "monthly": "月度",
+  "@monthly": {
+    "description": "Monthly subscription period"
+  },
+  
+  "weekly": "每周",
+  "@weekly": {
+    "description": "Weekly subscription period"
+  },
+  
+  "subscriptionDescription": "{price}/月。按{unitLabel}计费",
+  "@subscriptionDescription": {
+    "description": "Subscription pricing description",
+    "placeholders": {
+      "price": {
+        "type": "String",
+        "description": "Subscription price"
+      },
+      "unitLabel": {
+        "type": "String",
+        "description": "Billing unit label"
+      }
+    }
+  },
+  
+  "giveItATry": "试试看",
+  "@giveItATry": {
+    "description": "Give it a try button text"
+  },
+  
+  "freeTrialDescription": "{count}{getPeriod}免费试用",
+  "@freeTrialDescription": {
+    "description": "Free trial description",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "description": "Number of free trial periods"
+      },
+      "getPeriod": {
+        "type": "String",
+        "description": "Free trial period unit"
+      }
+    }
+  },
+  
+  "annually": "年度",
+  "@annually": {
+    "description": "Annually billing period"
+  },
+  
+  "semiAnnually": "半年度",
+  "@semiAnnually": {
+    "description": "Semi annually billing period"
+  },
+  
+  "threeMonths": "季度",
+  "@threeMonths": {
+    "description": "Three months billing period"
+  },
+  
+  "twoMonths": "双月",
+  "@twoMonths": {
+    "description": "Two months billing period"
+  },
+  
+  "joinCancelledDescription": "主持人已取消邀请。你无法再加入直播。",
+  "@joinCancelledDescription": {
+    "description": "Join cancelled by host message"
+  },
+  
+  "joinedAsACoHost": "作为共同主持人加入",
+  "@joinedAsACoHost": {
+    "description": "Joined as co-host message"
+  },
+  
+  "minFollowersNeededToGoLive": "需至少{count}粉丝才能直播",
+  "@minFollowersNeededToGoLive": {
+    "description": "Minimum followers needed to go live message",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "description": "Minimum number of followers required"
+      }
+    }
+  },
+  
+  "maxUserLinkAddDescription": "个人资料中最多只能添加{limit}个链接。",
+  "@maxUserLinkAddDescription": {
+    "description": "Maximum user links limit message",
+    "placeholders": {
+      "limit": {
+        "type": "int",
+        "description": "Maximum number of links allowed"
+      }
+    }
+  },
+  
+  "refresh": "刷新",
+  "@refresh": {
+    "description": "Refresh button text"
+  },
+  
+  "lost": "丢失",
+  "@lost": {
+    "description": "Lost connection text"
+  },
+  
+  "connection": "连接",
+  "@connection": {
+    "description": "Connection text"
+  },
+  
+  "noInternetDesc": "似乎未连接到互联网",
+  "@noInternetDesc": {
+    "description": "No internet connection description"
+  },
+  
+  "downloadingFailed": "下载失败。",
+  "@downloadingFailed": {
+    "description": "Download failed error message"
+  },
+  
+  "from": "来自",
+  "@from": {
+    "description": "From text"
+  },
+  
+  "somethingWentWrong": "出了点问题。",
+  "@somethingWentWrong": {
+    "description": "Something went wrong error message"
+  },
+  
+  "registrationBonusTitle": "🎉 欢迎奖励已存入钱包！",
+  "@registrationBonusTitle": {
+    "description": "Registration bonus notification title"
+  },
+  
+  "registrationBonusDescription": "你已获得注册奖励！享受硬币，立即开始探索吧！",
+  "@registrationBonusDescription": {
+    "description": "Registration bonus notification description"
+  },
+  
+  "youAre": "你是",
+  "@youAre": {
+    "description": "You are text"
+  },
+  
+  "member": "成员",
+  "@member": {
+    "description": "Member text"
+  },
+  
+  "battleEndedGiftNotSent": "哎呀！！对战已结束，请稍候..",
+  "@battleEndedGiftNotSent": {
+    "description": "Battle ended gift not sent message"
+  },
+  
+  "liveStreamNotificationTitle": "嘿，{name}正在直播",
+  "@liveStreamNotificationTitle": {
+    "description": "Live stream notification title",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "description": "Name of the user who went live"
+      }
+    }
+  },
+  
+  "liveStreamNotificationBody": "赶快加入，不要错过。",
+  "@liveStreamNotificationBody": {
+    "description": "Live stream notification body"
+  },
+  
+  "livestreamHasEnded": "直播已结束。",
+  "@livestreamHasEnded": {
+    "description": "Livestream has ended message"
+  },
+  
+  "theHostHasTurnedOffYourVideo": "主持人已关闭你的视频。",
+  "@theHostHasTurnedOffYourVideo": {
+    "description": "Host turned off your video message"
+  },
+  
+  "theHostHasTurnedOffYourAudio": "主持人已关闭你的音频。",
+  "@theHostHasTurnedOffYourAudio": {
+    "description": "Host turned off your audio message"
+  },
+  
+  "theCoHostHasTurnedOffTheirVideo": "共同主持人已关闭你的视频。",
+  "@theCoHostHasTurnedOffTheirVideo": {
+    "description": "Co-host turned off your video message"
+  },
+  
+  "theCoHostHasTurnedOffTheirAudio": "共同主持人已关闭你的音频。",
+  "@theCoHostHasTurnedOffTheirAudio": {
+    "description": "Co-host turned off your audio message"
+  },
+  
+  "emailIsNotValid": "邮箱无效",
+  "@emailIsNotValid": {
+    "description": "Email is not valid error message"
+  },
+
+
+
+    "alreadyHaveAccount": "已有账号",
+   "@alreadyHaveAccount": {
+    "description": "Already Have Account "
+  },
+   "noAccount": "没有账号?",
+  "@noAccount": {
+    "description": "Dont  Have Account "
+  },
+  "signInWith": "Sign in with {provider}",
+  "signInWith": "使用{provider}登录",
+    "@signInWithText": {
+      "placeholders": {
+        "provider": {
+          "type": "String",
+          "example": "Google"
+        }
+      }
+    },
+  "verificationTokenSent": "验证码已发送至 {email}",
+  "@verificationTokenSent": {
+      "placeholders": {
+        "email": {
+          "type": "String",
+          "example": "johndale@gmail.com"
+        }
+      }
+    },
+  "recoveryPassword": "恢复密码",
+  "@recoveryPassword": {
+    "description": "Password recovery"
+  },
+  "forgotPasswordEmailConfirmation": "邮箱验证",
+  "changePassword": "修改密码",
+  "newPassword": "新密码",
+  "otp": "重置令牌",
+  "goBackConfirmation": "确定要返回吗？",
+  "loseAllEdits": "如果现在返回，您将丢失所有编辑内容。",
+
+
+
+
+  "homeNavBarItemLabel": "首页",
+    "@homeNavBarItemLabel": {
+      "description": "Home navigation bar item tooltip"
+    },
+    "friendsNavBarItemLabel": "朋友",
+    "@friendsNavBarItemLabel": {
+      "description": "Trending navigation bar item tooltip"
+    },
+    "inboxNavBarItemLabel": "消息",
+    "@inboxNavBarItemLabel": {
+      "description": "Messages navigation bar item tooltip"
+    },
+    "profileNavBarItemLabel": "我",
+    "@profileNavBarItemLabel": {
+      "description": "Me navigation bar item tooltip"
+    },
+    "searchButton": "搜索",
+    "@searchButton": {
+      "description": "Search navigation bar item tooltip"
+    },
+    "searchPlaceholder": "搜索",
+    "@searchPlaceholder": {
+      "description": "Search placeholder text"
+    },
+    "searchHistory": "搜索历史",
+    "@searchHistory": {
+      "description": "Search history text"
+    },
+    "createMediaNavBarItemLabel": "创建内容",
+    "@createMediaNavBarItemLabel": {
+      "description": "Create media navigation bar item tooltip"
+    },
+  
+    "homeFollowTabBarLabel": "关注",
+    "@homeFollowTabBarLabel": {
+      "description": "Home tab bar item tooltip"
+    },
+    "homeExploreTabBarLable": "发现",
+    "@homeExploreTabBarLable": {
+      "description": "Home tab bar item tooltip"
+    },
+    "homeExploreForYouTabBar": "推荐",
+    "@homeExploreForYouTabBar": {
+      "description": "Home tab bar item tooltip"
+    },
+    "homeExploreLiveTabBar": "直播",
+    "@homeExploreLiveTabBar": {
+      "description": "Home tab bar item tooltip"
+    },
+  
+    "meRedNoteID": "小红书号: {id}",
+    "@meRedNoteID": {
+        "description": "Text shown in me screen to show red note ID",
+        "placeholders": {
+        "id": {
+          "type": "String",
+          "example": "123456789"
+        }
+      }
+    },
+    "meIPAddress": "IP属地: {ip}",
+    "@meIPAddress": {
+      "description": "Text shown in me screen to show IP address",
+      "placeholders": {
+        "ip": {
+          "type": "String",
+          "example": "123456789"
+        }
+      }
+    },
+    "meBioPlaceholder": "Write a bio...",
+    "@meBioPlaceholder": {
+      "description": "Text shown in me screen to show bio placeholder"
+    },
+
+    "meFollowing": "关注",
+    "@meFollowing": {
+      "description": "Text shown in me screen to show following"
+    },
+    "meFollowers": "粉丝",
+    "@meFollowers": {
+      "description": "Text shown in me screen to show followers"
+    },
+    "mePosts": "笔记",
+    "@mePosts": {
+      "description": "Text shown in me screen to show posts"
+    },
+    "meLikesAndCollection": "获赞和收藏",
+    "@meLikesAndCollection": {
+      "description": "Text shown in me screen to show likes and collection"
+    },
+    "meLikesAndCollectionNotes": "当前发布的笔记数",
+    "@meLikesAndCollectionNotes": {
+      "description": "Text shown in me screen to show likes and collection notes"
+    },
+    "meLikesAndCollectionLikes": "当前获得的点赞数",
+    "@meLikesAndCollectionLikes": {
+      "description": "Text shown in me screen to show likes and collection likes"
+    },
+    "meLikesAndCollectionCollects": "当前获得的收藏数",
+    "@meLikesAndCollectionCollects": {
+      "description": "Text shown in me screen to show likes and collection collects"
+    },
+    "meButtonEditProfile": "编辑资料",
+    "@meButtonEditProfile": {
+      "description": "Text shown in me screen to edit profile"
+    },
+    "meButtonFollow": "关注",
+    "@meButtonFollow": {
+      "description": "Text shown in me screen to follow"
+    },
+    "meButtonFollowing": "已关注",
+    "@meButtonFollowing": {
+      "description": "Text shown in me screen to show following"
+    },
+    "meButtonFollowers": "粉丝",
+    "@meButtonFollowers": {
+      "description": "Text shown in me screen to show followers"
+    },
+    "meButtonMessage": "发私信",
+    "@meButtonMessage": {
+      "description": "Text shown in me screen to show message"
+    },
+    "mePostTabBarLabel": "笔记",
+    "@mePostTabBarLabel": {
+      "description": "Text shown in me screen to show posts"
+    },
+    "meLikesTabBarLabel": "赞过",
+    "@meLikesTabBarLabel": {
+      "description": "Text shown in me screen to show likes"
+    },
+    "meCollectionTabBarLabel": "收藏",
+    "@meCollectionTabBarLabel": {
+      "description": "Text shown in me screen to show collection"
+    },
+    "meCollectionNotesTabBarLabel": "笔记 {count}",
+    "@meCollectionNotesTabBarLabel": {
+      "description": "Text shown in me screen to show collection notes",
+      "placeholders": {
+        "count": {
+          "type": "int",
+          "example": "1"
+        }
+      }
+    },
+  
+    "meCollectionBoardsTabBarLabel": "专辑 {count}",
+    "@meCollectionBoardsTabBarLabel": {
+      "description": "Text shown in me screen to show collection boards",
+      "placeholders": {
+        "count": {
+          "type": "int",
+          "example": "1"
+        }
+      }
+    },
+    "meLikesLikeTabBarLabel": "赞 {count}",
+    "@meLikesLikeTabBarLabel": {
+      "description": "Text shown in me screen to show likes",
+      "placeholders": {
+        "count": {
+          "type": "int",
+          "example": "1"
+        }
+      }
+    },
+    "meLikesNicedVideosTabBarLabel": "好视频 {count}",
+    "@meLikesNicedVideosTabBarLabel": {
+      "description": "Text shown in me screen to show niced videos",
+      "placeholders": {
+        "count": {
+          "type": "int",
+          "example": "1"
+        }
+      
+      }
+    },
+
+    "editProfilePageText": "编辑资料",
+    "@editProfilePageText": {
+      "description": "Text shown in me screen to edit profile"
+    },
+    "editProfileUserNameText": "名字",
+    "@editProfileUserNameText": {
+      "description": "Text shown in me screen to show full name"
+    },
+  
+    "editProfileRednoteIDText": "小红书号",
+    "@editProfileRednoteIDText": {
+      "description": "Text shown in me screen to show rednote ID"
+    },  
+    "editProfileBioText": "简介",
+    "@editProfileBioText": {
+      "description": "Text shown in me screen to show bio"
+    },
+    "editProfileBioPlaceholderText": "介绍一下自己",
+    "@editProfileBioPlaceholderText": {
+      "description": "Text shown in me screen to show bio placeholder"
+    },
+    "editProfileGenderPlaceholderText": "选择性别",
+    "@editProfileGenderPlaceholderText": {
+      "description": "Text shown in me screen to show bio placeholder"
+    },
+    "editProfileGender": "性别",
+    "@editProfileGender": {
+      "description": "Text shown in me screen to show  gender"
+    },
+    "editProfileEditNameText": "编辑名字",
+    "@editProfileEditNameText": {
+      "description": "Text shown in me screen to edit name"
+    },
+    "editProfileEditRednoteIDText": "编辑小红书号",
+    "@editProfileEditRednoteIDText": {
+      "description": "Text shown in me screen to edit rednote ID"
+    },
+    "editProfileEditBioText": "编辑简介",
+    "@editProfileEditBioText": {
+      "description": "Text shown in me screen to edit bio"
+    },
+    "editProfileEditGenderText": "编辑性别",
+    "@editProfileEditGenderText": {
+      "description": "Text shown in me screen to edit Gender"
+    },
+    "editProfileConfireButtonText": "确认",
+    "@editProfileConfireButtonText": {
+      "description": "Text shown in me screen to confirm edit profile"
+    },
+    "editProfileSaveButtonText": "保存",
+    "@editProfileSaveButtonText": {
+      "description": "Text shown in me screen to cancel edit profile"
+    },
+    
+  
+  
+    "settingsText": "设置",
+    "@settingsText": {
+      "description": "Text shown in me screen to show settings"
+    },
+    "settingsAccountText": "账号与安全",
+    "@settingsAccountText": {
+      "description": "Text shown in me screen to show account security"
+    },
+    "settingsGeneralText": "通用设置",
+    "@settingsGeneralText": {
+      "description": "Text shown in me screen to show general settings"
+    },
+    "settingsNotificationsText": "通知设置",
+    "@settingsNotificationsText": {
+      "description": "Text shown in me screen to show notifications settings"
+    },
+    "settingsStorageText": "存储空间",
+    "@settingsStorageText": {
+      "description": "Text shown in me screen to show storage settings"
+    },
+    "settingsAboutText": "关于RedNoteJCY",
+    "@settingsAboutText": {
+      "description": "Text shown in me screen to show about settings"
+    },
+    "settingsLogOut": "退出登录",
+    "@settingsLogOut": {
+      "description": "Text shown in me screen to log out"
+    },
+    "settingsAccountEmailText": "邮箱",
+    "@settingsAccountEmailText": {
+      "description": "Text shown in me screen to show email"
+    },
+    "settingsAccountPasswordText": "密码",
+    "@settingsAccountPasswordText": {
+      "description": "Text shown in me screen to show password"
+    },
+    "settingsGeneralLanguageText": "语言",
+    "@settingsGeneralLanguageText": {
+      "description": "Text shown in me screen to show language settings"
+    },
+    "settingsGeneralLanguageSelectLableText": "选择语言",
+    "@settingsGeneralLanguageSelectLableText": {
+      "description": "Text shown in me screen to show select language"
+    },
+    "settingsGeneralThemeText": "主题",
+    "@settingsGeneralThemeText": {
+      "description": "Text shown in me screen to show theme settings"
+    },
+   
+    "settingsGeneralDarkModeLableText": "深色模式",
+    "@settingsGeneralDarkModeLableText": {
+      "description": "Text shown in me screen to show dark mode"
+    },
+    "settingsGeneralLightModeLableText": "浅色模式",
+    "@settingsGeneralLightModeLableText": {
+      "description": "Text shown in me screen to show light mode"
+    },
+    "settingsGeneralSystemModeLableText": "跟随系统",
+    "@settingsGeneralSystemModeLableText": {
+      "description": "Text shown in me screen to show system mode"
+    },
+    "settingsGeneralThemeSelectLableText": "选择主题",
+    "@settingsGeneralThemeSelectLableText": {
+      "description": "Text shown in me screen to show select theme"
+    },
+    "settingsGeneralThemeSelectDescriptionText": "为应用选择主题",
+    "@settingsGeneralThemeSelectDescriptionText": {
+      "description": "Text shown in me screen to show select theme description"
+    },
+
+"settingsGeneralDispalyLable": "显示",
+  "@settingsGeneralDispalyLable": {
+    "description": "Text shown in me screen to show display"
+  },
+
+  "settingsNotificationsReceviceText": "接收通知",
+  "@settingsNotificationsReceviceText": {
+    "description": "Text shown in me screen to show receive notifications"
+  },
+  "settingsNotificationsLikesAndColectsText": "赞和收藏",
+  "@settingsNotificationsLikesAndColectsText": {
+    "description": "Text shown in me screen to show likes and collects notifications"
+  },
+
+  "settingsNotificationsEngagmentLabel": "互动通知",
+  "@settingsNotificationsEngagmentLabel": {
+    "description": "Text shown in me screen to show engagement notifications"
+  },
+
+  "settingsNotificationsCommentsText": "评论",
+  "@settingsNotificationsCommentsText": {
+    "description": "Text shown in me screen to show comments notifications"
+  },
+  "settingsNotificationsNewFollowersText": "新增关注",
+  "@settingsNotificationsNewFollowersText": {
+    "description": "Text shown in me screen to show new followers notifications"
+  },
+  "settingsNotificationsAtText": "@",
+  "@settingsNotificationsAtText": {
+    "description": "Text shown in me screen to show @ notifications"
+  },
+
+  "settingsNotificationChatLable": "私信通知",
+  "@settingsNotificationChatLable": {
+    "description": "Text shown in me screen to show chat notifications"
+  },
+  "settingsNotificationsChatText": "私信",
+  "@settingsNotificationsChatText": {
+    "description": "Text shown in me screen to show chat notifications"
+  },
+
+
+    "settingsAboutVersionText": "版本",
+    "@settingsAboutVersionText": {
+      "description": "Text shown in me screen to show version"
+    },
+    "settingsAboutVersionDescriptionText": "版本 {version}",
+    "@settingsAboutVersionDescriptionText": {
+      "description": "Text shown in me screen to show version description",
+      "placeholders": {
+        "version": {
+          "type": "String",
+          "example": "1.0.0"
+        }
+      }
+    },
+    "messagesText": "消息",
+    "@messagesText": {
+      "description": "Text shown in messages screen"
+    },
+    "messageAppBarText": "消息",
+    "@messageAppBarText": {
+      "description": "Text shown in message screen"
+    },
+    "messageLikesAndCollection": "赞和收藏",
+    "@messageLikesAndCollection": {
+      "description": "Text shown in message screen to show likes and collection"
+    },
+    "messageNewFollowers": "新增关注",
+    "@messageNewFollowers": {
+      "description": "Text shown in message screen to show new followers"
+    },
+    "messageCommentsAndAt": "评论和@",
+    "@messageCommentsAndAt": {
+      "description": "Text shown in message screen to show comments and @"
+    },
+    "messageNoMessages": "暂无消息",
+    "@messageNoMessages": {
+      "description": "Text shown in message screen to show no messages"
+    },
+    "trendingMoreText": "更多",
+    "@trendingMoreText": {
+      "description": "Text shown in trending screen to show more"
+    },
+    "trendingNoPostsText": "暂无帖子",
+    "@trendingNoPostsText": {
+      "description": "Text shown in trending screen to show no posts"
+    },
+    "commentsTotalAapBar": "共 {count} 条评论",
+    "@commentsTotalAapBar": {
+      "description": "Text shown in comments screen to show total comments",
+      "placeholders": {
+        "count": {
+          "type": "int",
+          "example": "1"
+        }
+      }
+    },
+    "commentsAuthorlable": "作者",
+    "@commentsAuthorlable": {
+      "description": "Text shown in comments screen to show author"
+    },
+    "commentsReplylable": "回复",
+    "@commentsReplylable": {
+      "description": "Text shown in comments screen to show reply"
+    },
+    "commentsViewMoreReplyText": "展开 {count} 条回复",
+    "@commentsViewMoreReplyText": {
+      "description": "Text shown in comments screen to show view more replies",
+      "placeholders": {
+        "count": {
+          "type": "int",
+          "example": "1"
+        }
+      }
+    },
+    "commentsPalceholderText": "写评论...",
+    "@commentsPalceholderText": {
+      "description": "Text shown in comments screen to show placeholder"
+    },
+
+    "drawerDiscoverFriend": "发现朋友",
+    "@drawerDiscoverFriend": {
+      "description": "Text shown in drawer screen to show placeholder"
+    },
+    "drawerMyComment": "我的评论",
+    "@drawerMyComment": {
+      "description": "Text shown in drawer screen to show placeholder"
+    },
+  
+    "drawerHistory": "浏览记录",
+    "@drawerHistory": {
+      "description": "Text shown in drawer screen to show placeholder"
+    },
+    "drawerScan": "扫一扫",
+  "@drawerScan": {
+    "description": "Text shown in drawer screen to show placeholder"
+  },
+  "drawerSetting": "设置",
+  "@drawerSetting": {
+    "description": "Text shown in drawer screen to show placeholder"
+  },
+  
+  
+    "likesText": "喜欢",
+    "@likesText": {
+      "description": "Text displaying statis Likes text"
+    },
+    "likesCountText": "{count, plural, =1{{count} 赞} other{{count} 赞}}",
+    "@likesCountText": {
+      "description": "Text shown in post footer section that display count of likes",
+      "placeholders": {
+        "count": {
+          "type": "int",
+          "example": "1"
+        }
+      }
+    },
+    "likedByText": "{userName} 和其他 {count, plural, =1{{count} 人} other{{count} 人}}赞了",
+    "@likedByText": {
+      "placeholders": {
+        "userName": {
+          "type": "String",
+          "example": "john.dale"
+        },
+        "count": {
+          "type": "int",
+          "example": "1"
+        }
+      }
+    },
+    "likeText": "点赞",
+    "unlikeText": "取消赞",
+    "likesCountTextShort": "{count}",
+    "@likesCountTextShort": {
+      "description": "Text shown in post footer section that display short count of likes",
+      "placeholders": {
+        "count": {
+          "type": "int",
+          "example": "1"
+        }
+      }
+    },
+    "originalAudioText": "原声",
+    "discardEditsText": "放弃编辑",
+    "discardText": "放弃",
+    "doneText": "完成",
+    "draftEmpty": "草稿为空",
+    "errorText": "错误",
+    "uploadText": "上传",
+    "loseAllEditsText": "如果现在返回，您将丢失所有编辑内容。",
+    "saveDraft": "保存草稿",
+    "successfullySavedText": "保存成功",
+    "tapToTypeText": "点击输入...",
+    "noPostsText": "暂无帖子！",
+    "noPostFoundText": "未找到帖子！",
+    "addCommentText": "添加评论",
+    "noChatsText": "暂无聊天！",
+    "startChatText": "开始聊天",
+    "deleteCommentText": "删除评论",
+    "commentDeleteConfirmationText": "确定要删除这条评论吗？",
+    "deleteMessageText": "删除消息",
+    "messageDeleteConfirmationText": "确定要删除这条消息吗？",
+    "deleteChatText": "删除聊天",
+    "chatDeleteConfirmationText": "确定要删除这个聊天吗？",
+    "deleteReelText": "删除短视频",
+    "reelDeleteConfirmationText": "确定要删除这个短视频吗？",
+    "deleteStoryText": "删除故事",
+    "storyDeleteConfirmationText": "确定要删除这个故事吗？",
+    "commentText": "评论",
+    "commentsText": "评论",
+    "noCommentsText": "暂无评论",
+    "seeAllComments": "查看全部 {count} 条评论",
+    "@seeAllComments": {
+      "description": "Text shown under the post caption",
+      "placeholders": {
+        "count": {
+          "type": "int",
+          "example": "1"
+        }
+      }
+    },
+    "yourStoryLabel": "你的故事",
+    "@yourStoryLabel": {
+      "description": "Text shown under the first storie in stories list view marked as your story"
+    },
+    "postsText": "帖子",
+    "@postsText": {
+      "description": "Text displaying static Posts text"
+    },
+    "followUser": "关注",
+    "followingUser": "已关注",
+    "followersText": "粉丝",
+    "@followersText": {
+      "description": "Text displaying static Followers text"
+    },
+    "followingsText": "关注",
+    "@followingsText": {
+      "description": "Text displaying static Following text"
+    },
+    "followersCountText": "{count, plural, =1{{count} 粉丝} other{{count} 粉丝}}",
+    "@followersCountText": {
+      "placeholders": {
+        "count": {
+          "type": "int",
+          "example": "1"
+        }
+      }
+    },
+    "followingsCountText": "{count, plural, other{关注 {count} 人}}",
+    "@followingsCountText": {
+      "placeholders": {
+        "count": {
+          "type": "int",
+          "example": "1"
+        }
+      }
+    },
+    "postsCount": "{count, plural, =1{帖子} other{帖子}}",
+    "@postsCount": {
+      "description": "Text describing the count of posts",
+      "placeholders": {
+        "count": {
+          "type": "int",
+          "example": "1"
+        }
+      }
+    },
+    "profilePostsAppBarTitle": "帖子",
+    "@profilePostsAppBarTitle": {
+      "description": "Text shown in app bar in user all posts screen"
+    },
+    "followersCount": "{count, plural, =1{粉丝} other{粉丝}}",
+    "@followersCount": {
+      "description": "Text describing the count of posts",
+      "placeholders": {
+        "count": {
+          "type": "int",
+          "example": "1"
+        }
+      }
+    },
+    "followingsCount": "{count, plural, =1{关注} other{关注}}",
+    "@followingsCount": {
+      "description": "Text describing the count of user followings",
+      "placeholders": {
+        "count": {
+          "type": "int",
+          "example": "1"
+        }
+      }
+    },
+    "optionsText": "选项",
+    "viewProfileText": "查看个人资料",
+    "editProfileText": "编辑个人资料",
+    "editingText": "编辑中",
+    "@editProfileText": {
+      "description": "Text shown in account view to edit profile"
+    },
+    "editPostText": "编辑帖子",
+    "@editPostText": {
+      "description": "Text shown in post edit view to edit post"
+    },
+    "shareProfileText": "分享个人资料",
+    "@shareProfileText": {
+      "description": "Text shown in account view to share profile"
+    },
+    "sharePostText": "分享",
+    "@sharePostText": {
+      "description": "Tooltip text shown in post popup to share post"
+    },
+    "sharePostCaptionHintText": "添加消息...",
+    "sendText": "发送",
+    "sendSeparatelyText": "单独发送",
+    "addStoryText": "新建",
+    "@addStoryText": {
+      "description": "Text shown in account view to add new story"
+    },
+    "sponsoredPostText": "赞助",
+    "@sponsoredPostText": {
+      "description": "Text shown on sponsored post indicating that the post is sponsored by author"
+    },
+    "visitSponsoredInstagramProfile": "访问Instagram个人资料",
+    "@visitSponsoredInstagramProfile": {
+      "description": "Text shown on sponsored post telling that this action will navigate user to author instagram profile"
+    },
+    "visitSponsoredPostAuthorProfileText": "访问Instagram个人资料",
+    "@visitSponsoredPostAuthorProfileText": {
+      "description": "Text shown on sponsored post telling that this action will navigate user to author profile"
+    },
+    "learnMoreAboutUserPromoText": "了解更多",
+    "@learnMoreAboutUserPromoText": {
+      "description": "Text shown in a floating action promo in user profile when was navigated from sponsored post"
+    },
+    "visitUserPromoWebsiteText": "访问网站",
+    "@visitUserPromoWebsiteText": {
+      "description": "Text shown in a floating action promo in user profile when was navigated from sponsored post"
+    },
+    "cancelFollowingText": "取消关注",
+    "@cancelFollowingText": {
+      "description": "Text shown in modal bottom sheet to cancel current following to user"
+    },
+    "haveSeenAllRecentPosts": "已全部看完",
+    "@haveSeenAllRecentPosts": {
+      "description": "Header text shown in divider block when user have seen all recent posts"
+    },
+    "haveSeenAllRecentPostsInPast3Days": "您已经看完过去3天的所有新帖子。",
+    "@haveSeenAllRecentPostsInPast3Days": {
+      "description": "Body text shown in divider block when user have seen all recent posts in past 3 days"
+    },
+    "suggestedForYouText": "为你推荐",
+    "@suggestedForYouText": {
+      "description": "Text shown in a suggested section block."
+    },
+    "andText": "和",
+    "othersText": "{count, plural, =0{} =1{另外 {count} 人} other{另外 {count} 人}}",
+    "@othersText": {
+      "placeholders": {
+        "count": {
+          "type": "int",
+          "example": "1"
+        }
+      }
+    },
+    "newPostText": "新帖子",
+    "newAvatarImageText": "新头像",
+    "writeCaptionText": "写标题...",
+    "logOutText": "退出登录",
+    "logOutConfirmationText": "确定要退出登录吗？",
+    "notShowAgainText": "不再显示",
+    "blockPostAuthorText": "屏蔽帖子作者",
+    "blockAuthorText": "屏蔽作者",
+    "blockAuthorConfirmationText": "确定要屏蔽这位作者吗？",
+    "blockText": "屏蔽",
+    "refreshText": "刷新",
+    "noReelsFoundText": "暂无短视频",
+    "publishText": "发布",
+    "searchText": "搜索",
+    "addMessageText": "添加消息",
+    "messageText": "消息",
+    "editPictureText": "编辑图片",
+    "requiredFieldText": "此字段为必填项",
+    "passwordLengthErrorText": "密码应至少包含 {count} 个字符",
+    "@passwordLengthErrorText": {
+      "placeholders": {
+        "characters": {
+          "type": "int",
+          "example": "1"
+        }
+      }
+    },
+    "changeText": "更改",
+    "changePhotoText": "更换照片",
+    "fullNameEditDescription": "使用您所知名的名称帮助他人发现您的账号：可以是全名、昵称或商业名称。\n\n您在14天内只能更改两次名称。",
+    "usernameEditDescription": "您将能够在14天内将用户名改回 {username}",
+    "@usernameEditDescription": {
+      "placeholders": {
+        "username": {
+          "type": "String",
+          "example": "emil"
+        }
+      }
+    },
+    "profileInfoEditConfirmationText": "确定要将 {changeType} 更改为 {newUsername} 吗？",
+    "@profileInfoEditConfirmationText": {
+      "placeholders": {
+        "newUsername": {
+          "type": "String",
+          "example": "jorge"
+        },
+        "changeType": {
+          "type": "String",
+          "example": "username"
+        }
+      }
+    },
+    "profileInfoChangePeriodText": "您只能在 {count} 天内更改 {changeType} 两次",
+    "@profileInfoChangePeriodText": {
+      "placeholders": {
+        "changeType": {
+          "type": "String",
+          "example": "username"
+        },
+        "count": {
+          "type": "int",
+          "example": "14"
+        }
+      }
+    },
+    "forgotPasswordText": "忘记密码？",
+    "recoveryPasswordText": "密码恢复",
+    "orText": "或",
+    "signInWithText": "使用{provider}登录",
+    "@signInWithText": {
+      "placeholders": {
+        "provider": {
+          "type": "String",
+          "example": "Google"
+        }
+      }
+    },
+    "goBackConfirmationText": "确定要返回吗？",
+    "goBackText": "返回",
+    "furtherText": "继续",
+    "somethingWentWrongText": "出错了！",
+    "failedToCreateStoryText": "创建故事失败",
+    "successfullyCreatedStoryText": "成功创建故事！",
+    "createText": "创建",
+    "reelText": "短视频",
+    "postText": "帖子",
+    "storyText": "故事",
+    "removeText": "移除",
+    "removeFollowerText": "移除粉丝",
+    "removeFollowerConfirmationText": "确定要移除这位粉丝吗？",
+    "deletePostText": "删除帖子",
+    "deletePostConfirmationText": "确定要删除这篇帖子吗？",
+    "cancelText": "取消",
+    "captionText": "标题",
+    "noCameraFoundText": "未找到相机！",
+    "videoText": "视频",
+    "photoText": "照片",
+    "clearImagesText": "清除已选图片",
+    "galleryText": "图库",
+    "deletingText": "删除",
+    "notFoundingCameraText": "未找到辅助相机",
+    "holdButtonText": "按住录制",
+    "noMediaFound": "没有媒体文件",
+    "acceptAllPermissionsText": "失败！请接受所有访问权限。",
+    "noLastMessagesText": "没有最近消息",
+    "onlineText": "在线",
+    "moreText": "更多",
+    "noAccountText": "没有账号？",
+    "alreadyHaveAccountText": "已有账号？",
+    "nameText": "姓名",
+    "usernameText": "用户名",
+    "bioPlaceholderText": "写一段简介...",
+    "forgotPasswordEmailConfirmationText": "邮箱验证",
+    "verificationTokenSentText": "验证码已发送至 {email}",
+    "@verificationTokenSentText": {
+      "placeholders": {
+        "email": {
+          "type": "String",
+          "example": "johndale@gmail.com"
+        }
+      }
+    },
+    "changePasswordSuccessText": "{email} 的密码修改成功",
+    "@changePasswordSuccessText": {
+      "placeholders": {
+        "email": {
+          "type": "String",
+          "example": "johndale@gmail.com"  
+        }
+      }
+    },
+    "emailText": "邮箱",
+    "otpText": "重置令牌",
+    "changePasswordText": "修改密码",
+    "passwordText": "密码",
+    "newPasswordText": "新密码",
+    "loginText": "登录",
+    "signUpText": "注册",
+    "bioText": "简介",
+    "postUnavailableText": "帖子不可用",
+    "postUnavailableDescriptionText": "此帖子不可用",
+    "editText": "编辑",
+    "editedText": "已编辑",
+    "deleteText": "删除",
+    "replyText": "回复",
+    "replyToText": "回复 {username}",
+    "replyingToText": "回复给 {username}",
+    "@replyingToText": {
+      "placeholders": {
+        "username": {
+          "type": "String",
+          "example": "emil"
+        }
+      }
+    },
+    "themeText": "主题",
+    "systemOption": "跟随系统",
+    "@systemOption": {
+      "description": "The option to use system-wide theme in the theme selector menu"
+    },
+    "lightModeOption": "浅色",
+    "@lightModeOption": {
+      "description": "The option for light mode in the theme selector menu"
+    },
+    "darkModeOption": "深色",
+    "@darkModeOption": {
+      "description": "The option for dark mode in the theme selector menu"
+    },
+    "languageText": "语言",
+    "ruOptionText": "俄语",
+    "enOptionText": "英语",
+    "secondsAgo": "{seconds, plural, =1{1秒前} other{{seconds}秒前}}",
+    "@secondsAgo": {
+      "description": "Represents a text of seconds ago",
+      "placeholders": {
+        "seconds": {
+          "type": "int",
+          "example": "1"
+        }
+      }
+    },
+    "minutesAgo": "{minutes, plural, =1{1分钟前} other{{minutes}分钟前}}",
+    "@minutesAgo": {
+      "description": "Represents a text of minutes ago",
+      "placeholders": {
+        "minutes": {
+          "type": "int",
+          "example": "1"
+        }
+      }
+    },
+    "hoursAgo": "{hours, plural, =1{1小时前} other{{hours}小时前}}",
+    "@hoursAgo": {
+      "description": "Represents a text of hours ago",
+      "placeholders": {
+        "hours": {
+          "type": "int",
+          "example": "1"
+        }
+      }
+    },
+    "daysAgo": "{days, plural, =1{1天前} other{{days}天前}}",
+    "@daysAgo": {
+      "description": "Represents a text of days ago",
+      "placeholders": {
+        "days": {
+          "type": "int",
+          "example": "1"
+        }
+      }
+    },
+    "weeksAgo": "{weeks, plural, =1{1周前} other{{weeks}周前}}",
+    "@weeksAgo": {
+      "description": "Represents a text of weeks ago",
+      "placeholders": {
+        "weeks": {
+          "type": "int",
+          "example": "1"
+        }
+      }
+    },
+    "monthsAgo": "{months, plural, =1{1个月前} other{{months}个月前}}",
+    "@monthsAgo": {
+      "description": "Represents a text of months ago",
+      "placeholders": {
+        "months": {
+          "type": "int",
+          "example": "1"
+        }
+      }
+    },
+    "yearsAgo": "{years, plural, =1{1年前} other{{years}年前}}",
+    "@yearsAgo": {
+      "description": "Represents a text of years ago",
+      "placeholders": {
+        "years": {
+          "type": "int",
+          "example": "1"
+        }
+      }
+    },
+    "networkError": "发生了网络错误。\n请检查您的连接并重试。",
+    "@networkError": {
+      "description": "Text displayed when a network error occurs."
+    },
+    "networkErrorButton": "重试",
+    "@networkErrorButton": {
+      "description": "Text displayed on the refresh button when a network error occurs."
+    }
+    
+
+}

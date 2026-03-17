@@ -1,0 +1,2507 @@
+{
+  "@@locale": "enn",
+  "@@last_modified": "2025-08-15T00:00:00.000Z",
+  
+  "language": "Language",
+  "@language": {
+    "description": "Language selection text"
+  },
+  
+  "fromAroundTheWorld": "FROM AROUND THE WORLD",
+  "@fromAroundTheWorld": {
+    "description": "Text showing content from around the world"
+  },
+  
+  "continueText": "Continue",
+  "@continueText": {
+    "description": "Continue button text"
+  },
+  
+  "shareYourTalent": "Share your talent with the people around the world and build your healthy fanbase.",
+  "@shareYourTalent": {
+    "description": "Onboarding text about sharing talent"
+  },
+  
+  "next": "Next",
+  "@next": {
+    "description": "Next button text"
+  },
+  
+  "getAppreciated": "GET APPRECIATED",
+  "@getAppreciated": {
+    "description": "Get appreciated section title"
+  },
+  
+  "select": "Select",
+  "@select": {
+    "description": "Select button text"
+  },
+  
+  "collectLikesAndComments": "Collect likes and comments from your fans, which boosts you to create more content!",
+  "@collectLikesAndComments": {
+    "description": "Description about collecting likes and comments"
+  },
+  
+  "multipleSocialGateways": "MULTIPLE SOCIAL GATEWAYS",
+  "@multipleSocialGateways": {
+    "description": "Multiple social gateways section title"
+  },
+  
+  "postContentOptions": "Post Reels, Images, Videos, Go Live. Choose any way fits to you & your audience!",
+  "@postContentOptions": {
+    "description": "Description of content posting options"
+  },
+  
+  "nearby": "Nearby",
+  "@nearby": {
+    "description": "Nearby content filter"
+  },
+  
+  "following": "Following",
+  "@following": {
+    "description": "Following content filter"
+  },
+  
+  "followersOnly": "Followers Only",
+  "@followersOnly": {
+    "description": "Followers only privacy setting"
+  },
+  
+  "everyone": "Everyone",
+  "@everyone": {
+    "description": "Everyone privacy setting"
+  },
+  
+  "follow": "Follow",
+  "@follow": {
+    "description": "Follow button text"
+  },
+  
+  "more": "More",
+  "@more": {
+    "description": "More button text"
+  },
+  
+  "less": "Less",
+  "@less": {
+    "description": "Less button text"
+  },
+  
+  "comments": "Comments",
+  "@comments": {
+    "description": "Comments section title"
+  },
+  
+  "reply": "Reply",
+  "@reply": {
+    "description": "Reply button text"
+  },
+  
+  "likes": "Likes",
+  "@likes": {
+    "description": "Likes count text"
+  },
+  
+  "view": "View",
+  "@view": {
+    "description": "View button text"
+  },
+  
+  "hide": "Hide",
+  "@hide": {
+    "description": "Hide button text"
+  },
+  
+  "replies": "Replies",
+  "@replies": {
+    "description": "Replies section title"
+  },
+  
+  "views": "Views",
+  "@views": {
+    "description": "Views count text"
+  },
+  
+  "post": "POST",
+  "@post": {
+    "description": "Post button text"
+  },
+  
+  "posts": "Posts",
+  "@posts": {
+    "description": "Posts section title"
+  },
+  
+  "writeHere": "Write here",
+  "@writeHere": {
+    "description": "Write here placeholder text"
+  },
+  
+  "whatDoYouThink": "What do you think",
+  "@whatDoYouThink": {
+    "description": "What do you think placeholder text"
+  },
+  
+  "replyingTo": "Replying to",
+  "@replyingTo": {
+    "description": "Replying to text prefix"
+  },
+  
+  "coinsYouHave": "Coins You Have",
+  "@coinsYouHave": {
+    "description": "Coins you have text"
+  },
+  
+  "coins": "Coins",
+  "@coins": {
+    "description": "Coins plural text"
+  },
+  
+  "coin": "Coin",
+  "@coin": {
+    "description": "Coin singular text"
+  },
+  
+  "send": "Send",
+  "@send": {
+    "description": "Send button text"
+  },
+  
+  "sendGifts": "Send Gifts",
+  "@sendGifts": {
+    "description": "Send gifts button text"
+  },
+  
+  "yourGiftHasBeenSent": "Your gift has been sent",
+  "@yourGiftHasBeenSent": {
+    "description": "Gift sent confirmation message"
+  },
+  
+  "successfully": "Successfully",
+  "@successfully": {
+    "description": "Successfully text"
+  },
+  
+  "checkVideos": "Check Videos",
+  "@checkVideos": {
+    "description": "Check videos button text"
+  },
+  
+  "audioDetails": "Audio Details",
+  "@audioDetails": {
+    "description": "Audio details text"
+  },
+  
+  "makeReel": "Make Reel",
+  "@makeReel": {
+    "description": "Make reel button text"
+  },
+  
+  "reels": "Reels",
+  "@reels": {
+    "description": "Reels section title"
+  },
+  
+  "reportPost": "Report {reportType}",
+  "@reportPost": {
+    "description": "Report post text with type placeholder",
+    "placeholders": {
+      "reportType": {
+        "type": "String",
+        "description": "Type of content being reported"
+      }
+    }
+  },
+  
+  "report": "Report",
+  "@report": {
+    "description": "Report button text"
+  },
+  
+  "country": "Country",
+  "@country": {
+    "description": "Country field label"
+  },
+  
+  "description": "Description",
+  "@description": {
+    "description": "Description field label"
+  },
+  
+  "submit": "Submit",
+  "@submit": {
+    "description": "Submit button text"
+  },
+  
+  "agreeToPolicy": "By proceeding forward, You agree to the,",
+  "@agreeToPolicy": {
+    "description": "Agreement to policy text"
+  },
+  
+  "privacyPolicy": "Privacy Policy",
+  "@privacyPolicy": {
+    "description": "Privacy policy link text"
+  },
+  
+  "andText": "and",
+  "@andText": {
+    "description": "And conjunction text"
+  },
+  
+  "termsOfUse": "Terms of Use",
+  "@termsOfUse": {
+    "description": "Terms of use link text"
+  },
+  
+  "descriptionHere": "Description here..",
+  "@descriptionHere": {
+    "description": "Description placeholder text"
+  },
+  
+  "signIn": "SIGN IN",
+  "@signIn": {
+    "description": "Sign in button text"
+  },
+  
+  "toContinue": "TO CONTINUE",
+  "@toContinue": {
+    "description": "To continue text"
+  },
+  
+  "enterYourEmail": "Enter Your Email",
+  "@enterYourEmail": {
+    "description": "Enter email placeholder text"
+  },
+  
+  "enterPassword": "Enter Password",
+  "@enterPassword": {
+    "description": "Enter password placeholder text"
+  },
+  
+  "forgetPassword": "Forget Password?",
+  "@forgetPassword": {
+    "description": "Forget password link text"
+  },
+  
+  "logIn": "Log in",
+  "@logIn": {
+    "description": "Log in button text"
+  },
+  
+  "logOut": "Log out",
+  "@logOut": {
+    "description": "Log out button text"
+  },
+  
+  "deleteAccount": "Delete Account",
+  "@deleteAccount": {
+    "description": "Delete account button text"
+  },
+  
+  "createAccountHere": "Create account here!",
+  "@createAccountHere": {
+    "description": "Create account link text"
+  },
+  
+  "continueWith": "Continue With",
+  "@continueWith": {
+    "description": "Continue with text prefix"
+  },
+  
+  "signUp": "SIGN UP &",
+  "@signUp": {
+    "description": "Sign up text"
+  },
+  
+  "startJourney": "START JOURNEY",
+  "@startJourney": {
+    "description": "Start journey text"
+  },
+  
+  "fullName": "Full Name",
+  "@fullName": {
+    "description": "Full name field label"
+  },
+  
+  "email": "Email",
+  "@email": {
+    "description": "Email field label"
+  },
+  
+  "password": "Password",
+  "@password": {
+    "description": "Password field label"
+  },
+  
+  "reTypePassword": "Re-Type Password",
+  "@reTypePassword": {
+    "description": "Re-type password field label"
+  },
+  
+  "enterHere": "Enter here..",
+  "@enterHere": {
+    "description": "Enter here placeholder text"
+  },
+  
+  "createAccount": "Create Account",
+  "@createAccount": {
+    "description": "Create account button text"
+  },
+  
+  "enterFullName": "Enter Full Name",
+  "@enterFullName": {
+    "description": "Enter full name placeholder text"
+  },
+  
+  "livestreams": "LIVESTREAMS",
+  "@livestreams": {
+    "description": "Livestreams section title"
+  },
+  
+  "searchHere": "Search here..",
+  "@searchHere": {
+    "description": "Search here placeholder text"
+  },
+  
+  "viewers": "Viewers",
+  "@viewers": {
+    "description": "Viewers count text"
+  },
+  
+  "messages": "Messages",
+  "@messages": {
+    "description": "Messages section title"
+  },
+  
+  "message": "Message",
+  "@message": {
+    "description": "Message text"
+  },
+  
+  "chats": "Chats",
+  "@chats": {
+    "description": "Chats section title"
+  },
+  
+  "requests": "Requests",
+  "@requests": {
+    "description": "Requests section title"
+  },
+  
+  "followers": "Followers",
+  "@followers": {
+    "description": "Followers count text"
+  },
+  
+  "lvl": "LVL",
+  "@lvl": {
+    "description": "Level abbreviation text"
+  },
+  
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings menu title"
+  },
+  
+  "openSettings": "Open Setting",
+  "@openSettings": {
+    "description": "Open settings button text"
+  },
+  
+  "publish": "Publish",
+  "@publish": {
+    "description": "Publish button text"
+  },
+  
+  "website": "Website",
+  "@website": {
+    "description": "Website link text"
+  },
+  
+  "instagram": "Instagram",
+  "@instagram": {
+    "description": "Instagram link text"
+  },
+  
+  "youtube": "Youtube",
+  "@youtube": {
+    "description": "Youtube link text"
+  },
+  
+  "shopNow": "Shop Now",
+  "@shopNow": {
+    "description": "Shop now button text"
+  },
+  
+  "feed": "Feed",
+  "@feed": {
+    "description": "Feed section title"
+  },
+  
+  "activity": "Activity",
+  "@activity": {
+    "description": "Activity section title"
+  },
+  
+  "system": "System",
+  "@system": {
+    "description": "System section title"
+  },
+  
+  "story": "Story",
+  "@story": {
+    "description": "Story text"
+  },
+  
+  "unFollow": "Unfollow",
+  "@unFollow": {
+    "description": "Unfollow button text"
+  },
+  
+  "goLive": "Go Live",
+  "@goLive": {
+    "description": "Go live button text"
+  },
+  
+  "levels": "Levels",
+  "@levels": {
+    "description": "Levels section title"
+  },
+  
+  "gatherMoreCoins": "Gather more coins, ascend to new heights, and proudly showcase your badge on your profile for all to admire.",
+  "@gatherMoreCoins": {
+    "description": "Description about gathering coins and levels"
+  },
+  
+  "level": "Level",
+  "@level": {
+    "description": "Level text"
+  },
+  
+  "collection": "Collection",
+  "@collection": {
+    "description": "Collection section title"
+  },
+  
+  "you": "You",
+  "@you": {
+    "description": "You text"
+  },
+  
+  "become": "Become",
+  "@become": {
+    "description": "Become text"
+  },
+  
+  "plus": "PLUS+",
+  "@plus": {
+    "description": "Plus subscription text"
+  },
+  
+  "personal": "Personal",
+  "@personal": {
+    "description": "Personal section title"
+  },
+  
+  "editProfile": "Edit Profile",
+  "@editProfile": {
+    "description": "Edit profile button text"
+  },
+  
+  "savedPosts": "Saved Posts",
+  "@savedPosts": {
+    "description": "Saved posts section title"
+  },
+  
+  "languages": "Languages",
+  "@languages": {
+    "description": "Languages setting title"
+  },
+  
+  "blockedUsers": "Blocked Users",
+  "@blockedUsers": {
+    "description": "Blocked users section title"
+  },
+  
+  "myQrCode": "My QR Code",
+  "@myQrCode": {
+    "description": "My QR code section title"
+  },
+  
+  "coinWallet": "Coin Wallet",
+  "@coinWallet": {
+    "description": "Coin wallet section title"
+  },
+  
+  "privacy": "Privacy",
+  "@privacy": {
+    "description": "Privacy section title"
+  },
+  
+  "whoCanSeePosts": "Who Can See Posts",
+  "@whoCanSeePosts": {
+    "description": "Who can see posts privacy setting"
+  },
+  
+  "showMyFollowings": "Show My Followings",
+  "@showMyFollowings": {
+    "description": "Show my followings privacy setting"
+  },
+  
+  "showChatBtn": "Show Chat Button",
+  "@showChatBtn": {
+    "description": "Show chat button privacy setting"
+  },
+  
+  "notifications": "Notifications",
+  "@notifications": {
+    "description": "Notifications section title"
+  },
+  
+  "general": "General",
+  "@general": {
+    "description": "General section title"
+  },
+  
+  "postLikes": "Post Likes",
+  "@postLikes": {
+    "description": "Post likes notification setting"
+  },
+  
+  "commentsOnPost": "Comments On Post",
+  "@commentsOnPost": {
+    "description": "Comments on post notification setting"
+  },
+  
+  "mentions": "Mentions",
+  "@mentions": {
+    "description": "Mentions notification setting"
+  },
+  
+  "giftsReceived": "Gifts Received",
+  "@giftsReceived": {
+    "description": "Gifts received notification setting"
+  },
+  
+  "chatMessage": "Chat Message",
+  "@chatMessage": {
+    "description": "Chat message notification setting"
+  },
+  
+  "subscribeToPlus": "Subscribe to Plus and have  ad-free experience and verified icon on your profile.",
+  "@subscribeToPlus": {
+    "description": "Subscribe to plus description"
+  },
+  
+  "noAds": "No Ads",
+  "@noAds": {
+    "description": "No ads feature text"
+  },
+  
+  "getVerified": "Get Verified",
+  "@getVerified": {
+    "description": "Get verified feature text"
+  },
+  
+  "subscribeNow": "Subscribe Now",
+  "@subscribeNow": {
+    "description": "Subscribe now button text"
+  },
+  
+  "subscriptionTerms": "The subscription renews automatically as per the plan unless cancelled within 24 hours before the end of the current period. You can manage and cancel subscriptions anytime from the app store/play store settings.",
+  "@subscriptionTerms": {
+    "description": "Subscription terms and conditions"
+  },
+  
+  "userId": "User ID",
+  "@userId": {
+    "description": "User ID field label"
+  },
+  
+  "profileImage": "Profile Image",
+  "@profileImage": {
+    "description": "Profile image field label"
+  },
+  
+  "username": "Username",
+  "@username": {
+    "description": "Username field label"
+  },
+  
+  "bio": "Bio",
+  "@bio": {
+    "description": "Bio field label"
+  },
+  
+  "phoneNumber": "Phone Number",
+  "@phoneNumber": {
+    "description": "Phone number field label"
+  },
+  
+  "links": "Links",
+  "@links": {
+    "description": "Links section title"
+  },
+  
+  "link": "Link",
+  "@link": {
+    "description": "Link text"
+  },
+  
+  "title": "Title",
+  "@title": {
+    "description": "Title field label"
+  },
+  
+  "addLink": "Add Link",
+  "@addLink": {
+    "description": "Add link button text"
+  },
+  
+  "editLink": "Edit Link",
+  "@editLink": {
+    "description": "Edit link button text"
+  },
+  
+  "edit": "Edit",
+  "@edit": {
+    "description": "Edit button text"
+  },
+  
+  "delete": "Delete",
+  "@delete": {
+    "description": "Delete button text"
+  },
+  
+  "save": "Save",
+  "@save": {
+    "description": "Save button text"
+  },
+  
+  "share": "Share",
+  "@share": {
+    "description": "Share button text"
+  },
+  
+  "sharePost": "Share Post",
+  "@sharePost": {
+    "description": "Share post button text"
+  },
+  
+  "pin": "Pin",
+  "@pin": {
+    "description": "Pin button text"
+  },
+  
+  "unpin": "Unpin",
+  "@unpin": {
+    "description": "Unpin button text"
+  },
+  
+  "block": "Block",
+  "@block": {
+    "description": "Block button text"
+  },
+  
+  "unBlock": "UnBlock",
+  "@unBlock": {
+    "description": "Unblock button text"
+  },
+  
+  "scanCodeToCheckProfile": "Scan This code to check the profile",
+  "@scanCodeToCheckProfile": {
+    "description": "Scan QR code instruction"
+  },
+  
+  "balance": "Balance",
+  "@balance": {
+    "description": "Balance text"
+  },
+  
+  "collected": "Collected*",
+  "@collected": {
+    "description": "Collected coins text"
+  },
+  
+  "gifted": "Gifted*",
+  "@gifted": {
+    "description": "Gifted coins text"
+  },
+  
+  "gif": "GIF",
+  "@gif": {
+    "description": "GIF text"
+  },
+  
+  "purchased": "Purchased*",
+  "@purchased": {
+    "description": "Purchased coins text"
+  },
+  
+  "coinShop": "Coin Shop",
+  "@coinShop": {
+    "description": "Coin shop section title"
+  },
+  
+  "rechargeWallet": "Recharge your wallet. And send gifts to your favorite creators.",
+  "@rechargeWallet": {
+    "description": "Recharge wallet description"
+  },
+  
+  "purchase": "Purchase",
+  "@purchase": {
+    "description": "Purchase button text"
+  },
+  
+  "withdrawals": "Withdrawals",
+  "@withdrawals": {
+    "description": "Withdrawals section title"
+  },
+  
+  "requestWithdrawal": "Request Withdrawal",
+  "@requestWithdrawal": {
+    "description": "Request withdrawal button text"
+  },
+  
+  "pending": "Pending",
+  "@pending": {
+    "description": "Pending status text"
+  },
+  
+  "completed": "Completed",
+  "@completed": {
+    "description": "Completed status text"
+  },
+  
+  "rejected": "Rejected",
+  "@rejected": {
+    "description": "Rejected status text"
+  },
+  
+  "coinBalance": "Coin Balance",
+  "@coinBalance": {
+    "description": "Coin balance text"
+  },
+  
+  "estimatedValue": "Estimated Value",
+  "@estimatedValue": {
+    "description": "Estimated value text"
+  },
+  
+  "estimatedAmount": "Estimated Amount",
+  "@estimatedAmount": {
+    "description": "Estimated amount text"
+  },
+  
+  "amount": "Amount",
+  "@amount": {
+    "description": "Amount field label"
+  },
+  
+  "enterCoinAmount": "Enter Coin Amount..",
+  "@enterCoinAmount": {
+    "description": "Enter coin amount placeholder"
+  },
+  
+  "convertedAmount": "Converted Amount",
+  "@convertedAmount": {
+    "description": "Converted amount text"
+  },
+  
+  "createFeed": "Create Feed",
+  "@createFeed": {
+    "description": "Create feed button text"
+  },
+  
+  "writeSomethingHere": "Write something here..",
+  "@writeSomethingHere": {
+    "description": "Write something placeholder"
+  },
+  
+  "mention": "Mention",
+  "@mention": {
+    "description": "Mention text"
+  },
+  
+  "hashtags": "Hashtags",
+  "@hashtags": {
+    "description": "Hashtags text"
+  },
+  
+  "location": "Location",
+  "@location": {
+    "description": "Location field label"
+  },
+  
+  "allowComments": "Allow Comments",
+  "@allowComments": {
+    "description": "Allow comments setting"
+  },
+  
+  "selectMusic": "Select Music",
+  "@selectMusic": {
+    "description": "Select music button text"
+  },
+  
+  "explore": "Explore",
+  "@explore": {
+    "description": "Explore section title"
+  },
+  
+  "categories": "Categories",
+  "@categories": {
+    "description": "Categories section title"
+  },
+  
+  "saved": "Saved",
+  "@saved": {
+    "description": "Saved text"
+  },
+  
+  "preview": "Preview",
+  "@preview": {
+    "description": "Preview button text"
+  },
+  
+  "changeCover": "Change Cover",
+  "@changeCover": {
+    "description": "Change cover button text"
+  },
+  
+  "uploadNow": "Upload Now",
+  "@uploadNow": {
+    "description": "Upload now button text"
+  },
+  
+  "discard": "Discard",
+  "@discard": {
+    "description": "Discard button text"
+  },
+  
+  "done": "Done",
+  "@done": {
+    "description": "Done button text"
+  },
+  
+  "fontFamily": "Font Family",
+  "@fontFamily": {
+    "description": "Font family setting"
+  },
+  
+  "typeSomething": "Type Something...",
+  "@typeSomething": {
+    "description": "Type something placeholder"
+  },
+  
+  "users": "Users",
+  "@users": {
+    "description": "Users text"
+  },
+  
+  "user": "User",
+  "@user": {
+    "description": "User text"
+  },
+  
+  "places": "Places",
+  "@places": {
+    "description": "Places text"
+  },
+  
+  "enterLiveStreamTitle": "Enter Live Stream Title...",
+  "@enterLiveStreamTitle": {
+    "description": "Enter live stream title placeholder"
+  },
+  
+  "startLive": "Start Live",
+  "@startLive": {
+    "description": "Start live button text"
+  },
+  
+  "stop": "Stop",
+  "@stop": {
+    "description": "Stop button text"
+  },
+  
+  "startBattle": "Start Battle",
+  "@startBattle": {
+    "description": "Start battle button text"
+  },
+  
+  "battleStartingIn": "Battle Starting in",
+  "@battleStartingIn": {
+    "description": "Battle starting countdown text"
+  },
+  
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button text"
+  },
+  
+  "yes": "Yes",
+  "@yes": {
+    "description": "Yes button text"
+  },
+  
+  "members": "Members",
+  "@members": {
+    "description": "Members text"
+  },
+  
+  "audience": "Audience",
+  "@audience": {
+    "description": "Audience text"
+  },
+  
+  "invited": "Invited",
+  "@invited": {
+    "description": "Invited text"
+  },
+  
+  "invite": "Invite",
+  "@invite": {
+    "description": "Invite button text"
+  },
+  
+  "coHosts": "Co-hosts",
+  "@coHosts": {
+    "description": "Co-hosts text"
+  },
+  
+  "refuse": "Refuse",
+  "@refuse": {
+    "description": "Refuse button text"
+  },
+  
+  "accept": "Accept",
+  "@accept": {
+    "description": "Accept button text"
+  },
+  
+  "host": "Host",
+  "@host": {
+    "description": "Host text"
+  },
+  
+  "guest": "Guest",
+  "@guest": {
+    "description": "Guest text"
+  },
+  
+  "victory": "Victory",
+  "@victory": {
+    "description": "Victory text"
+  },
+  
+  "defeat": "Defeat",
+  "@defeat": {
+    "description": "Defeat text"
+  },
+  
+  "streamedFor": "Streamed For",
+  "@streamedFor": {
+    "description": "Streamed for duration text"
+  },
+  
+  "followersGained": "Followers Gained",
+  "@followersGained": {
+    "description": "Followers gained text"
+  },
+  
+  "totalCoinsCollected": "Total Coins Collected",
+  "@totalCoinsCollected": {
+    "description": "Total coins collected text"
+  },
+  
+  "goHome": "Go Home",
+  "@goHome": {
+    "description": "Go home button text"
+  },
+  
+  "streamEnded": "Stream Ended!",
+  "@streamEnded": {
+    "description": "Stream ended notification"
+  },
+  
+  "yourStreamEnded": "Your Stream Ended!",
+  "@yourStreamEnded": {
+    "description": "Your stream ended notification"
+  },
+  
+  "belowIsTheSummaryOfYourStream": "Below is the summary of your stream!",
+  "@belowIsTheSummaryOfYourStream": {
+    "description": "Stream summary introduction text"
+  },
+  
+  "fromBattle": "From Battle",
+  "@fromBattle": {
+    "description": "From battle text"
+  },
+  
+  "live": "Live",
+  "@live": {
+    "description": "Live indicator text"
+  },
+  
+  "checkProfile": "Check Profile",
+  "@checkProfile": {
+    "description": "Check profile button text"
+  },
+  
+  "youAreSendingCoinsTo": "You are sending coins to {participant}",
+  "@youAreSendingCoinsTo": {
+    "description": "Sending coins confirmation message",
+    "placeholders": {
+      "participant": {
+        "type": "String",
+        "description": "Name of the participant receiving coins"
+      }
+    }
+  },
+  
+  "youWillBeSentBackToMainView": "You will be sent back to main view in...",
+  "@youWillBeSentBackToMainView": {
+    "description": "Redirect countdown message"
+  },
+  
+  "streamEndedMinUserDescription": "The live stream has ended because min. {viewersCount} viewers are required to keep it going.",
+  "@streamEndedMinUserDescription": {
+    "description": "Stream ended due to minimum viewers message",
+    "placeholders": {
+      "viewersCount": {
+        "type": "int",
+        "description": "Minimum number of viewers required"
+      }
+    }
+  },
+  
+  "enterEmail": "Please enter an email. The email field is empty.",
+  "@enterEmail": {
+    "description": "Enter email validation message"
+  },
+  
+  "enterAPassword": "Please enter a password. The password field is empty.",
+  "@enterAPassword": {
+    "description": "Enter password validation message"
+  },
+  
+  "noUserFound": "No user found with that email. Please register with this email.",
+  "@noUserFound": {
+    "description": "No user found error message"
+  },
+  
+  "incorrectPassword": "Incorrect password provided for this user.",
+  "@incorrectPassword": {
+    "description": "Incorrect password error message"
+  },
+  
+  "weakPassword": "The password provided is too weak.",
+  "@weakPassword": {
+    "description": "Weak password error message"
+  },
+  
+  "accountExists": "The account already exists for that email.",
+  "@accountExists": {
+    "description": "Account exists error message"
+  },
+  
+  "fullNameEmpty": "Please enter a full name. The full name field is empty.",
+  "@fullNameEmpty": {
+    "description": "Full name empty validation message"
+  },
+  
+  "usernameEmpty": "Please enter a username. The username field is empty.",
+  "@usernameEmpty": {
+    "description": "Username empty validation message"
+  },
+  
+  "urlEmpty": "Please enter a URL link. The link field is empty.",
+  "@urlEmpty": {
+    "description": "URL empty validation message"
+  },
+  
+  "validUrl": "Please enter a valid URL link",
+  "@validUrl": {
+    "description": "Valid URL validation message"
+  },
+  
+  "urlTitleEmpty": "Please enter a title. The title field is empty.",
+  "@urlTitleEmpty": {
+    "description": "URL title empty validation message"
+  },
+  
+  "validUsernameEmpty": "Please enter a valid username.",
+  "@validUsernameEmpty": {
+    "description": "Valid username validation message"
+  },
+  
+  "confirmPasswordEmpty": "Please confirm your password. The confirm password field is empty.",
+  "@confirmPasswordEmpty": {
+    "description": "Confirm password empty validation message"
+  },
+  
+  "passwordMismatch": "The password and confirm password do not match.",
+  "@passwordMismatch": {
+    "description": "Password mismatch validation message"
+  },
+  
+  "invalidEmail": "The email is incorrect. Please enter a valid email.",
+  "@invalidEmail": {
+    "description": "Invalid email validation message"
+  },
+  
+  "verificationLinkSent": "A verification link has been sent to your email. Please verify the link to log in.",
+  "@verificationLinkSent": {
+    "description": "Verification link sent message"
+  },
+  
+  "verifyEmailFirst": "Please verify your email first, then proceed to log in.",
+  "@verifyEmailFirst": {
+    "description": "Verify email first message"
+  },
+  
+  "deleteLinkTitle": "Delete Link?",
+  "@deleteLinkTitle": {
+    "description": "Delete link confirmation title"
+  },
+  
+  "phoneCode": "Phone Code",
+  "@phoneCode": {
+    "description": "Phone code field label"
+  },
+  
+  "noData": "No Data Found",
+  "@noData": {
+    "description": "No data found message"
+  },
+  
+  "deleteLinkDescription": "Are you sure you want to delete this link? This action cannot be undone.",
+  "@deleteLinkDescription": {
+    "description": "Delete link confirmation description"
+  },
+  
+  "postIsBeginUploading": "Uploading post...",
+  "@postIsBeginUploading": {
+    "description": "Post uploading progress message"
+  },
+  
+  "storyIsBeginUploading": "Uploading story...",
+  "@storyIsBeginUploading": {
+    "description": "Story uploading progress message"
+  },
+  
+  "postUploadSuccessfully": "Post uploaded successfully.",
+  "@postUploadSuccessfully": {
+    "description": "Post upload success message"
+  },
+  
+  "storyUploadSuccess": "Story uploaded successfully.",
+  "@storyUploadSuccess": {
+    "description": "Story upload success message"
+  },
+  
+  "uploadingFailed": "Uploading failed.",
+  "@uploadingFailed": {
+    "description": "Upload failed error message"
+  },
+  
+  "addFilter": "Add Filter",
+  "@addFilter": {
+    "description": "Add filter button text"
+  },
+  
+  "applyAll": "Apply to all",
+  "@applyAll": {
+    "description": "Apply to all button text"
+  },
+  
+  "anErrorOccurredWhileApplyingTheVideoFilter": "An error occurred while applying the video filter.",
+  "@anErrorOccurredWhileApplyingTheVideoFilter": {
+    "description": "Video filter error message"
+  },
+  
+  "anErrorOccurredWhileCompressVideo": "An error occurred while compress the video.",
+  "@anErrorOccurredWhileCompressVideo": {
+    "description": "Video compression error message"
+  },
+  
+  "deletePostTitle": "Delete Post?",
+  "@deletePostTitle": {
+    "description": "Delete post confirmation title"
+  },
+  
+  "deletePostMessage": "Are you sure you want to delete this post? Once deleted, it cannot be restored.",
+  "@deletePostMessage": {
+    "description": "Delete post confirmation message"
+  },
+  
+  "postPinned": "Your post has been pinned.",
+  "@postPinned": {
+    "description": "Post pinned success message"
+  },
+  
+  "postUnpinned": "Your post has been unpinned.",
+  "@postUnpinned": {
+    "description": "Post unpinned success message"
+  },
+  
+  "pinLimitExceeded": "You can pin maximum {pinCount} post.",
+  "@pinLimitExceeded": {
+    "description": "Pin limit exceeded message",
+    "placeholders": {
+      "pinCount": {
+        "type": "int",
+        "description": "Maximum number of posts that can be pinned"
+      }
+    }
+  },
+  
+  "pinLimitExceededForComment": "You can pin maximum {pinCommentCount} comment.",
+  "@pinLimitExceededForComment": {
+    "description": "Comment pin limit exceeded message",
+    "placeholders": {
+      "pinCommentCount": {
+        "type": "int",
+        "description": "Maximum number of comments that can be pinned"
+      }
+    }
+  },
+  
+  "resetPasswordLinkSent": "A reset password link has been sent to your email. Please use it to reset your password.",
+  "@resetPasswordLinkSent": {
+    "description": "Reset password link sent message"
+  },
+  
+  "copyrightInfringement": "Copyright Infringement",
+  "@copyrightInfringement": {
+    "description": "Copyright infringement report reason"
+  },
+  
+  "hateSpeech": "Hate Speech",
+  "@hateSpeech": {
+    "description": "Hate speech report reason"
+  },
+  
+  "harassmentOrBullying": "Harassment or Bullying",
+  "@harassmentOrBullying": {
+    "description": "Harassment or bullying report reason"
+  },
+  
+  "violenceOrThreats": "Violence or Threats",
+  "@violenceOrThreats": {
+    "description": "Violence or threats report reason"
+  },
+  
+  "nudityOrSexualContent": "Nudity or Sexual Content",
+  "@nudityOrSexualContent": {
+    "description": "Nudity or sexual content report reason"
+  },
+  
+  "terrorismOrExtremistContent": "Terrorism or Extremist Content",
+  "@terrorismOrExtremistContent": {
+    "description": "Terrorism or extremist content report reason"
+  },
+  
+  "scamsOrFraud": "Scams or Fraud",
+  "@scamsOrFraud": {
+    "description": "Scams or fraud report reason"
+  },
+  
+  "spam": "Spam",
+  "@spam": {
+    "description": "Spam report reason"
+  },
+  
+  "impersonation": "Impersonation",
+  "@impersonation": {
+    "description": "Impersonation report reason"
+  },
+  
+  "misinformation": "Misinformation",
+  "@misinformation": {
+    "description": "Misinformation report reason"
+  },
+  
+  "reason": "Reason",
+  "@reason": {
+    "description": "Reason field label"
+  },
+  
+  "provideReportReason": "Please provide a detailed reason for the report.",
+  "@provideReportReason": {
+    "description": "Provide report reason instruction"
+  },
+  
+  "reportSubmitted": "Report submitted successfully.",
+  "@reportSubmitted": {
+    "description": "Report submitted success message"
+  },
+  
+  "blockUser": "Block {username}!",
+  "@blockUser": {
+    "description": "Block user confirmation title",
+    "placeholders": {
+      "username": {
+        "type": "String",
+        "description": "Username of the user to be blocked"
+      }
+    }
+  },
+  
+  "unblockUser": "UnBlock {username}!",
+  "@unblockUser": {
+    "description": "Unblock user confirmation title",
+    "placeholders": {
+      "username": {
+        "type": "String",
+        "description": "Username of the user to be unblocked"
+      }
+    }
+  },
+  
+  "blockUserConfirmation": "Are you sure you want to block this user? You will no longer see their followers or following, and they won't be able to view your profile, photos, or posts. Once blocked, this user will no longer be able to chat with you, and you won't be able to chat with them either.",
+  "@blockUserConfirmation": {
+    "description": "Block user confirmation message"
+  },
+  
+  "unblockUserConfirmation": "Once unblocked, this user will be able to chat with you again, and you can chat with them as well. They will also be able to see your profile, photos, and posts, and you will be able to view their followers and following.",
+  "@unblockUserConfirmation": {
+    "description": "Unblock user confirmation message"
+  },
+  
+  "youAreBlockThisUser": "You are bock this user",
+  "@youAreBlockThisUser": {
+    "description": "You are blocking this user message"
+  },
+  
+  "thisUserIsFreeze": "This user is freeze",
+  "@thisUserIsFreeze": {
+    "description": "This user is frozen message"
+  },
+  
+  "deleteCommentTitle": "Delete Comment!",
+  "@deleteCommentTitle": {
+    "description": "Delete comment confirmation title"
+  },
+  
+  "deleteReplyCommentTitle": "Delete Reply Comment!",
+  "@deleteReplyCommentTitle": {
+    "description": "Delete reply comment confirmation title"
+  },
+  
+  "deleteCommentMessage": "Are you sure you want to delete this comment? This action cannot be undone.",
+  "@deleteCommentMessage": {
+    "description": "Delete comment confirmation message"
+  },
+  
+  "deleteAccountMessage": "Do you really want to delete your account? All of your data will be deleted, and you won't be able to recover it again!",
+  "@deleteAccountMessage": {
+    "description": "Delete account confirmation message"
+  },
+  
+  "proceedConfirmation": "Do you really want to proceed?",
+  "@proceedConfirmation": {
+    "description": "Proceed confirmation message"
+  },
+  
+  "logoutConfirmation": "Are you sure you want to log out? You will need to log in again to access your account.",
+  "@logoutConfirmation": {
+    "description": "Logout confirmation message"
+  },
+  
+  "logoutTitle": "Logout!",
+  "@logoutTitle": {
+    "description": "Logout confirmation title"
+  },
+  
+  "deleteYourAccount": "Delete Your Account!",
+  "@deleteYourAccount": {
+    "description": "Delete account confirmation title"
+  },
+  
+  "noContentMessage": "There is nothing we can show you for now.",
+  "@noContentMessage": {
+    "description": "No content available message"
+  },
+  
+  "music": "music",
+  "@music": {
+    "description": "Music text"
+  },
+  
+  "discardEditsTitle": "Discard edits?",
+  "@discardEditsTitle": {
+    "description": "Discard edits confirmation title"
+  },
+  
+  "startAgainTitle": "Start Again?",
+  "@startAgainTitle": {
+    "description": "Start again confirmation title"
+  },
+  
+  "startAgain": "Start Again",
+  "@startAgain": {
+    "description": "Start again button text"
+  },
+  
+  "discardEditsMessage": "If you go back now, you'll lose all the edits you've made.",
+  "@discardEditsMessage": {
+    "description": "Discard edits confirmation message"
+  },
+  
+  "startAgainMessage": "If you go back now, you'll lose this draft",
+  "@startAgainMessage": {
+    "description": "Start again confirmation message"
+  },
+  
+  "discover": "Discover",
+  "@discover": {
+    "description": "Discover section title"
+  },
+  
+  "noLocationFound": "No location found.",
+  "@noLocationFound": {
+    "description": "No location found message"
+  },
+  
+  "startSearchingLocation": "Start searching for a location.",
+  "@startSearchingLocation": {
+    "description": "Start searching location instruction"
+  },
+  
+  "only": "Only",
+  "@only": {
+    "description": "Only text"
+  },
+  
+  "currentValue": "Current Value",
+  "@currentValue": {
+    "description": "Current value text"
+  },
+  
+  "accountDetails": "Account Details",
+  "@accountDetails": {
+    "description": "Account details section title"
+  },
+  
+  "selectGateway": "Select Gateway",
+  "@selectGateway": {
+    "description": "Select gateway instruction"
+  },
+  
+  "youCanNotEnterMoreThanEtc": "You cannot enter more than {coin} coins!",
+  "@youCanNotEnterMoreThanEtc": {
+    "description": "Cannot enter more coins message",
+    "placeholders": {
+      "coin": {
+        "type": "int",
+        "description": "Maximum number of coins allowed"
+      }
+    }
+  },
+  
+  "redeemGatewayNotFound": "Redeem gateway not found.",
+  "@redeemGatewayNotFound": {
+    "description": "Redeem gateway not found error message"
+  },
+  
+  "recordUpToSeconds": "Record up to {second} seconds.",
+  "@recordUpToSeconds": {
+    "description": "Recording time limit message",
+    "placeholders": {
+      "second": {
+        "type": "int",
+        "description": "Maximum recording time in seconds"
+      }
+    }
+  },
+  
+  "cameraMicrophonePermissionTitle": "Allow Camera & Microphone Access",
+  "@cameraMicrophonePermissionTitle": {
+    "description": "Camera and microphone permission request title"
+  },
+  
+  "cameraMicrophonePermissionDescription": "To capture photos, record videos, and use voice features, {appName} needs access to your camera and microphone. Please grant permission in your device settings.",
+  "@cameraMicrophonePermissionDescription": {
+    "description": "Camera and microphone permission request description",
+    "placeholders": {
+      "appName": {
+        "type": "String",
+        "description": "Name of the application"
+      }
+    }
+  },
+  
+  "openSetting": "Open setting",
+  "@openSetting": {
+    "description": "Open setting button text"
+  },
+  
+  "deleteStoryTitle": "Delete Story?",
+  "@deleteStoryTitle": {
+    "description": "Delete story confirmation title"
+  },
+  
+  "deleteStoryMessage": "Are you sure you want to delete this story?",
+  "@deleteStoryMessage": {
+    "description": "Delete story confirmation message"
+  },
+  
+  "deleteTextConfirmation": "Are you sure you want to delete this text?",
+  "@deleteTextConfirmation": {
+    "description": "Delete text confirmation message"
+  },
+  
+  "musicDownloadFailed": "Music download failed.",
+  "@musicDownloadFailed": {
+    "description": "Music download failed error message"
+  },
+  
+  "viewMore": "View More",
+  "@viewMore": {
+    "description": "View more button text"
+  },
+  
+  "downloadCompletedSuccessfully": "Download completed successfully!",
+  "@downloadCompletedSuccessfully": {
+    "description": "Download completed success message"
+  },
+  
+  "downloadHasStarted": "Download has started...",
+  "@downloadHasStarted": {
+    "description": "Download started progress message"
+  },
+  
+  "userNotFound": "User not found.",
+  "@userNotFound": {
+    "description": "User not found error message"
+  },
+  
+  "deleteMessageTitle": "Delete Message?",
+  "@deleteMessageTitle": {
+    "description": "Delete message confirmation title"
+  },
+  
+  "deleteChatUserTitle": "Delete {userName}?",
+  "@deleteChatUserTitle": {
+    "description": "Delete chat user confirmation title",
+    "placeholders": {
+      "userName": {
+        "type": "String",
+        "description": "Name of the user to be deleted from chat"
+      }
+    }
+  },
+  
+  "deleteChatUserDescription": "After deleting this user, you will not be able to restore the chat.",
+  "@deleteChatUserDescription": {
+    "description": "Delete chat user confirmation description"
+  },
+  
+  "deleteMessageDescription": "This message will be deleted only for you. The other person will still be able to see it. Do you want to continue?",
+  "@deleteMessageDescription": {
+    "description": "Delete message confirmation description"
+  },
+  
+  "sendMedia": "Send Media",
+  "@sendMedia": {
+    "description": "Send media button text"
+  },
+  
+  "selectMedia": "Select Media",
+  "@selectMedia": {
+    "description": "Select media button text"
+  },
+  
+  "video": "Video",
+  "@video": {
+    "description": "Video media type text"
+  },
+  
+  "image": "Image",
+  "@image": {
+    "description": "Image media type text"
+  },
+  
+  "youReceivedAGift": "You received a gift!",
+  "@youReceivedAGift": {
+    "description": "Gift received notification message"
+  },
+  
+  "youSentAGift": "You have sent a gift!",
+  "@youSentAGift": {
+    "description": "Gift sent confirmation message"
+  },
+  
+  "enableMicrophoneAccessTitle": "Enable Microphone Access",
+  "@enableMicrophoneAccessTitle": {
+    "description": "Enable microphone access permission title"
+  },
+  
+  "enableCameraAndMicrophoneAccessTitle": "Enable Camera and Microphone Access",
+  "@enableCameraAndMicrophoneAccessTitle": {
+    "description": "Enable camera and microphone access permission title"
+  },
+  
+  "enablePhotoAccessTitle": "Enable photos and videos access",
+  "@enablePhotoAccessTitle": {
+    "description": "Enable photo access permission title"
+  },
+  
+  "enablePhotoAccessDescription": "To Share photos and videos, {appName} needs access to Storage on your device.",
+  "@enablePhotoAccessDescription": {
+    "description": "Enable photo access permission description",
+    "placeholders": {
+      "appName": {
+        "type": "String",
+        "description": "Name of the application"
+      }
+    }
+  },
+  
+  "enableCameraAndMicrophoneAccessDescription": "You'll need to enable camera and microphone access in your settings to send a photo or video message.",
+  "@enableCameraAndMicrophoneAccessDescription": {
+    "description": "Enable camera and microphone access permission description"
+  },
+  
+  "enableMicrophoneAccessDescription": "You'll need to enable microphone access in your settings to send a voice message.",
+  "@enableMicrophoneAccessDescription": {
+    "description": "Enable microphone access permission description"
+  },
+  
+  "settingsButton": "Settings",
+  "@settingsButton": {
+    "description": "Settings button text"
+  },
+  
+  "deleteForYou": "Delete for you",
+  "@deleteForYou": {
+    "description": "Delete for you option text"
+  },
+  
+  "unSend": "Unsend",
+  "@unSend": {
+    "description": "Unsend message option text"
+  },
+  
+  "shareLimitMessage": "You can share with up to {shareChatLimit} chats.",
+  "@shareLimitMessage": {
+    "description": "Share limit message",
+    "placeholders": {
+      "shareChatLimit": {
+        "type": "int",
+        "description": "Maximum number of chats to share with"
+      }
+    }
+  },
+  
+  "chatRequestMessage": "{chatUserName} wants to chat with you. Approve it if you want to chat.",
+  "@chatRequestMessage": {
+    "description": "Chat request message",
+    "placeholders": {
+      "chatUserName": {
+        "type": "String",
+        "description": "Name of the user requesting to chat"
+      }
+    }
+  },
+  
+  "cannotMessageBlockedUser": "You cannot send messages to this account unless you unblock them.",
+  "@cannotMessageBlockedUser": {
+    "description": "Cannot message blocked user error message"
+  },
+  
+  "youBlockedUser": "You Blocked {blockUserName}  You cannot send messages to this account unless you unblock them.",
+  "@youBlockedUser": {
+    "description": "You blocked user message",
+    "placeholders": {
+      "blockUserName": {
+        "type": "String",
+        "description": "Name of the blocked user"
+      }
+    }
+  },
+  
+  "youAreBlockedByThisUser": "You are blocked by this user.",
+  "@youAreBlockedByThisUser": {
+    "description": "You are blocked by user message"
+  },
+  
+  "copiedToClipboard": "Copied to clipboard.",
+  "@copiedToClipboard": {
+    "description": "Copied to clipboard success message"
+  },
+  
+  "messageSent": "Message sent",
+  "@messageSent": {
+    "description": "Message sent confirmation"
+  },
+  
+  "storyUnavailable": "Story unavailable",
+  "@storyUnavailable": {
+    "description": "Story unavailable message"
+  },
+  
+  "deleteMusicTitle": "Delete Music?",
+  "@deleteMusicTitle": {
+    "description": "Delete music confirmation title"
+  },
+  
+  "deleteMusicMessage": "Are you sure you want to delete this music? This action cannot be undone.",
+  "@deleteMusicMessage": {
+    "description": "Delete music confirmation message"
+  },
+  
+  "sessionExpiredTitle": "Session Expired – Logged in on Another Device",
+  "@sessionExpiredTitle": {
+    "description": "Session expired notification title"
+  },
+  
+  "sessionExpiredMessage": "For security reasons, {appName} allows only one active session per account. It looks like you logged in on another device using the same email. To protect your account, we have automatically logged you out from this device.  If this wasn't you, please log in again. You can change your password from the login screen if needed.",
+  "@sessionExpiredMessage": {
+    "description": "Session expired notification message",
+    "placeholders": {
+      "appName": {
+        "type": "String",
+        "description": "Name of the application"
+      }
+    }
+  },
+  
+  "freezeTitle": "Your Account Has Been Frozen",
+  "@freezeTitle": {
+    "description": "Account frozen notification title"
+  },
+  
+  "freezeAccountSubject": "Request to Unfreeze My Account",
+  "@freezeAccountSubject": {
+    "description": "Email subject for account unfreeze request"
+  },
+  
+  "freezeDescription": "We're sorry, but it looks like your account has been temporarily frozen. This might be due to unusual activity or a policy-related concern.  For your security and to ensure proper access, your account has been placed on hold. You won't be able to use the app until the issue is resolved.  To unfreeze your account or to get more information, please reach out to our support team at {supportMail}. We're here to assist you and will do our best to help you get back up and running as quickly as possible.  Thank you for your patience and understanding.",
+  "@freezeDescription": {
+    "description": "Account frozen notification description",
+    "placeholders": {
+      "supportMail": {
+        "type": "String",
+        "description": "Support email address"
+      }
+    }
+  },
+  
+  "textRejectedAndContainsSuchThings": "Text is rejected because it includes such things: ",
+  "@textRejectedAndContainsSuchThings": {
+    "description": "Text rejected message prefix"
+  },
+  
+  "mediaRejectedAndContainsSuchThings": "Media is rejected because it contains such things: ",
+  "@mediaRejectedAndContainsSuchThings": {
+    "description": "Media rejected message prefix"
+  },
+  
+  "restrictUserRequests": "Restrict users requests to join.",
+  "@restrictUserRequests": {
+    "description": "Restrict user requests setting"
+  },
+  
+  "endStreamTitle": "End This Stream!",
+  "@endStreamTitle": {
+    "description": "End stream confirmation title"
+  },
+  
+  "endStreamMessage": "Do you really want to end this streaming?",
+  "@endStreamMessage": {
+    "description": "End stream confirmation message"
+  },
+  
+  "stopBattleTitle": "End Battle?",
+  "@stopBattleTitle": {
+    "description": "Stop battle confirmation title"
+  },
+  
+  "stopBattleDescription": "Are you sure you want to stop the battle? This action can't be undone.",
+  "@stopBattleDescription": {
+    "description": "Stop battle confirmation description"
+  },
+  
+  "requestTitle": "No Join Requests Yet",
+  "@requestTitle": {
+    "description": "No join requests empty state title"
+  },
+  
+  "requestDescription": "View and manage audience requests to join the live stream.",
+  "@requestDescription": {
+    "description": "No join requests empty state description"
+  },
+  
+  "audienceListEmptyTitle": "No Viewers Yet",
+  "@audienceListEmptyTitle": {
+    "description": "No viewers empty state title"
+  },
+  
+  "audienceListEmptyDescription": "Audience members will appear here when they join your live stream.",
+  "@audienceListEmptyDescription": {
+    "description": "No viewers empty state description"
+  },
+  
+  "invitedListEmptyTitle": "No One Invited",
+  "@invitedListEmptyTitle": {
+    "description": "No invited users empty state title"
+  },
+  
+  "invitedListEmptyDescription": "You haven't invited anyone yet. Invited users will be listed here.",
+  "@invitedListEmptyDescription": {
+    "description": "No invited users empty state description"
+  },
+  
+  "coHostListEmptyTitle": "No Co-hosts Yet",
+  "@coHostListEmptyTitle": {
+    "description": "No co-hosts empty state title"
+  },
+  
+  "coHostListEmptyDescription": "Co-hosts will appear here once they accept your invitation.",
+  "@coHostListEmptyDescription": {
+    "description": "No co-hosts empty state description"
+  },
+  
+  "sendingCoinsMessage": "You are sending coins to the above user.",
+  "@sendingCoinsMessage": {
+    "description": "Sending coins message"
+  },
+  
+  "noLivestreamsTitle": "No Live Streams Yet",
+  "@noLivestreamsTitle": {
+    "description": "No livestreams empty state title"
+  },
+  
+  "noLivestreamsDescription": "Live streams will appear here when someone goes live.",
+  "@noLivestreamsDescription": {
+    "description": "No livestreams empty state description"
+  },
+  
+  "noUserReelsTitle": "No Reels Yet",
+  "@noUserReelsTitle": {
+    "description": "No user reels empty state title"
+  },
+  
+  "noUserReelsDescription": "This user hasn't posted any reels so far.",
+  "@noUserReelsDescription": {
+    "description": "No user reels empty state description"
+  },
+  
+  "noMyPostsTitle": "You Haven't Shared Any Posts",
+  "@noMyPostsTitle": {
+    "description": "No my posts empty state title"
+  },
+  
+  "noMyPostsDescription": "Start posting to share your moments with the community.",
+  "@noMyPostsDescription": {
+    "description": "No my posts empty state description"
+  },
+  
+  "noUserPostsTitle": "No Posts Yet",
+  "@noUserPostsTitle": {
+    "description": "No user posts empty state title"
+  },
+  
+  "noUserPostsDescription": "This user hasn't shared any posts so far.",
+  "@noUserPostsDescription": {
+    "description": "No user posts empty state description"
+  },
+  
+  "chatListEmptyTitle": "Start a Conversation",
+  "@chatListEmptyTitle": {
+    "description": "Chat list empty state title"
+  },
+  
+  "chatListEmptyDescription": "Your chats will show up here once you start messaging someone.",
+  "@chatListEmptyDescription": {
+    "description": "Chat list empty state description"
+  },
+  
+  "chatRequestEmptyTitle": "No Requests Right Now",
+  "@chatRequestEmptyTitle": {
+    "description": "Chat request empty state title"
+  },
+  
+  "chatRequestEmptyDescription": "New chat requests will appear here when someone messages you.",
+  "@chatRequestEmptyDescription": {
+    "description": "Chat request empty state description"
+  },
+  
+  "joinRequestSentDescription": "Your request to join the live stream is pending approval.",
+  "@joinRequestSentDescription": {
+    "description": "Join request sent description"
+  },
+  
+  "joinedTheStream": "Joined the stream",
+  "@joinedTheStream": {
+    "description": "Joined the stream message"
+  },
+  
+  "join": "Join",
+  "@join": {
+    "description": "Join button text"
+  },
+  
+  "wantsYouToBeEtc": "wants you to be in this live video",
+  "@wantsYouToBeEtc": {
+    "description": "Invitation to join live video message"
+  },
+  
+  "requestingToJoinTheStream": "requesting to join the stream.",
+  "@requestingToJoinTheStream": {
+    "description": "Requesting to join stream message"
+  },
+  
+  "requestDeclinedByHost": "The host has declined your request to join the live stream.",
+  "@requestDeclinedByHost": {
+    "description": "Request declined by host message"
+  },
+  
+  "requestJoinToHost": "Your request to join the live stream has been sent to the host.",
+  "@requestJoinToHost": {
+    "description": "Request sent to host message"
+  },
+  
+  "exitLiveStream": "Exit live stream?",
+  "@exitLiveStream": {
+    "description": "Exit live stream confirmation question"
+  },
+  
+  "ifYouCheckThisProfileEtc": "If you check this profile, you will exit the live stream.",
+  "@ifYouCheckThisProfileEtc": {
+    "description": "Exit live stream warning message"
+  },
+  
+  "cannotLeaveDuringBattle": "You can't leave the live stream while a battle is in progress.",
+  "@cannotLeaveDuringBattle": {
+    "description": "Cannot leave during battle message"
+  },
+  
+  "getBack": "Get Back",
+  "@getBack": {
+    "description": "Get back button text"
+  },
+  
+  "exitLiveStreamTitle": "Exit Live Stream?",
+  "@exitLiveStreamTitle": {
+    "description": "Exit live stream confirmation title"
+  },
+  
+  "exitLiveStreamDescription": "Are you sure you want to leave the live stream? If the stream has ended, you won't be able to join again. ",
+  "@exitLiveStreamDescription": {
+    "description": "Exit live stream confirmation description"
+  },
+  
+  "scanQrCode": "Scan QR Code",
+  "@scanQrCode": {
+    "description": "Scan QR code button text"
+  },
+  
+  "scanQrProfileSearch": "Scan the QR of the profile you want to search.",
+  "@scanQrProfileSearch": {
+    "description": "Scan QR profile search instruction"
+  },
+  
+  "uploadFromGallery": "Upload From Gallery",
+  "@uploadFromGallery": {
+    "description": "Upload from gallery button text"
+  },
+  
+  "reelsEmptyTitle": "Nothing to Watch Yet",
+  "@reelsEmptyTitle": {
+    "description": "Reels empty state title"
+  },
+  
+  "reelsEmptyDescription": "Reels will appear here once new content is shared.",
+  "@reelsEmptyDescription": {
+    "description": "Reels empty state description"
+  },
+  
+  "searchPageEmptyTitle": "Nothing to Show Yet",
+  "@searchPageEmptyTitle": {
+    "description": "Search page empty state title"
+  },
+  
+  "searchPageEmptyDescription": "Explore content by entering keywords in the search bar above.",
+  "@searchPageEmptyDescription": {
+    "description": "Search page empty state description"
+  },
+  
+  "km": "km",
+  "@km": {
+    "description": "Kilometers abbreviation"
+  },
+  
+  "qrCodeMessage": "an artist based in Portland. I find inspiration in nature and urban life. Let's connect and create something beautiful! 🌿🖌️",
+  "@qrCodeMessage": {
+    "description": "QR code profile message example"
+  },
+  
+  "videoPathNotFound": "Video path not found.",
+  "@videoPathNotFound": {
+    "description": "Video path not found error message"
+  },
+  
+  "activityLikedPost": "has liked your post",
+  "@activityLikedPost": {
+    "description": "Activity notification for liked post"
+  },
+  
+  "commentHasBeenLiked": "liked your comment.",
+  "@commentHasBeenLiked": {
+    "description": "Activity notification for liked comment"
+  },
+  
+  "activityCommentedPost": "has commented on your post : {commentDescription}",
+  "@activityCommentedPost": {
+    "description": "Activity notification for commented post",
+    "placeholders": {
+      "commentDescription": {
+        "type": "String",
+        "description": "The comment text"
+      }
+    }
+  },
+  
+  "activityGIFComment": "has commented on your post with a GIF.",
+  "@activityGIFComment": {
+    "description": "Activity notification for GIF comment"
+  },
+  
+  "activityReplyingToComment": "{username} replied to your comment : {commentDescription}",
+  "@activityReplyingToComment": {
+    "description": "Activity notification for reply to comment",
+    "placeholders": {
+      "username": {
+        "type": "String",
+        "description": "Username who replied"
+      },
+      "commentDescription": {
+        "type": "String",
+        "description": "The reply text"
+      }
+    }
+  },
+  
+  "notifyMentionedInPost": "has mentioned you in post.",
+  "@notifyMentionedInPost": {
+    "description": "Notification for being mentioned in post"
+  },
+  
+  "notifyMentionedInComment": "Mentioned you in comment",
+  "@notifyMentionedInComment": {
+    "description": "Notification for being mentioned in comment"
+  },
+  
+  "notifyStartedFollowing": "has started following you",
+  "@notifyStartedFollowing": {
+    "description": "Notification for new follower"
+  },
+  
+  "notifyReplyMentionedInComment": "has reply mentioned you in comment : {commentDescription}",
+  "@notifyReplyMentionedInComment": {
+    "description": "Notification for being mentioned in reply",
+    "placeholders": {
+      "commentDescription": {
+        "type": "String",
+        "description": "The reply text"
+      }
+    }
+  },
+  
+  "activitySentGift": "has sent you gift",
+  "@activitySentGift": {
+    "description": "Activity notification for gift received"
+  },
+  
+  "postCommentEmptyTitle": "No Comments Yet",
+  "@postCommentEmptyTitle": {
+    "description": "Post comments empty state title"
+  },
+  
+  "postCommentEmptyDescription": "This post doesn't have any comments. Join in and share your thoughts.",
+  "@postCommentEmptyDescription": {
+    "description": "Post comments empty state description"
+  },
+  
+  "postSentSuccessfully": "Post sent successfully",
+  "@postSentSuccessfully": {
+    "description": "Post sent success message"
+  },
+  
+  "searchGiphy": "Search {brandName}",
+  "@searchGiphy": {
+    "description": "Search Giphy placeholder",
+    "placeholders": {
+      "brandName": {
+        "type": "String",
+        "description": "Brand name for search"
+      }
+    }
+  },
+  
+  "nearbyReelsPermissionTitle": "Find Reels Around You",
+  "@nearbyReelsPermissionTitle": {
+    "description": "Nearby reels location permission title"
+  },
+  
+  "nearbyReelsPermissionDescription": "Allow location access to explore reels shared by people near you.",
+  "@nearbyReelsPermissionDescription": {
+    "description": "Nearby reels location permission description"
+  },
+  
+  "locationServicesDisabledTitle": "Location Services Are Still Disabled",
+  "@locationServicesDisabledTitle": {
+    "description": "Location services disabled notification title"
+  },
+  
+  "locationServicesDisabledDescription": "To see nearby reels, please turn on location services in your device settings.",
+  "@locationServicesDisabledDescription": {
+    "description": "Location services disabled notification description"
+  },
+  
+  "seePlacesNearYou": "See places near you.",
+  "@seePlacesNearYou": {
+    "description": "See places near you instruction"
+  },
+  
+  "turnOnLocationServicesMessage": "To include nearby places, turn on location services.",
+  "@turnOnLocationServicesMessage": {
+    "description": "Turn on location services instruction message"
+  },
+  
+  "turnOnLocationServicesButton": "Turn on Location Services",
+  "@turnOnLocationServicesButton": {
+    "description": "Turn on location services button text"
+  },
+  
+  "nothingToShowHere": "Nothing To Show Here",
+  "@nothingToShowHere": {
+    "description": "Nothing to show here message"
+  },
+  
+  "userHidFollowings": "This user has decided not to show their followings.",
+  "@userHidFollowings": {
+    "description": "User hidden followings message"
+  },
+  
+  "blockListEmptyTitle": "No Blocked Users",
+  "@blockListEmptyTitle": {
+    "description": "Block list empty state title"
+  },
+  
+  "blockListEmptyDescription": "Users you block will appear here. You haven't blocked anyone yet.",
+  "@blockListEmptyDescription": {
+    "description": "Block list empty state description"
+  },
+  
+  "redeemMinCoinDescription": "You need to reach the minimum coin amount before you can redeem.",
+  "@redeemMinCoinDescription": {
+    "description": "Redeem minimum coin requirement description"
+  },
+  
+  "userListEmptyTitle": "No Users Found",
+  "@userListEmptyTitle": {
+    "description": "User list empty state title"
+  },
+  
+  "userListEmptyDescription": "Users will appear here when available.",
+  "@userListEmptyDescription": {
+    "description": "User list empty state description"
+  },
+  
+  "freeze": "Freeze",
+  "@freeze": {
+    "description": "Freeze action text"
+  },
+  
+  "unFreeze": "UnFreeze",
+  "@unFreeze": {
+    "description": "Unfreeze action text"
+  },
+  
+  "profileTemporarilyFrozen": "This profile has been temporarily frozen due to policy violations or suspicious activity. Access is restricted until review is complete.",
+  "@profileTemporarilyFrozen": {
+    "description": "Profile temporarily frozen message"
+  },
+  
+  "profileUnavailable": "Profile Unavailable",
+  "@profileUnavailable": {
+    "description": "Profile unavailable message"
+  },
+  
+  "admin": "Admin",
+  "@admin": {
+    "description": "Admin role text"
+  },
+  
+  "days": "Days",
+  "@days": {
+    "description": "Days plural text"
+  },
+  
+  "weeks": "Weeks",
+  "@weeks": {
+    "description": "Weeks plural text"
+  },
+  
+  "months": "Months",
+  "@months": {
+    "description": "Months plural text"
+  },
+  
+  "years": "Years",
+  "@years": {
+    "description": "Years plural text"
+  },
+  
+  "day": "Day",
+  "@day": {
+    "description": "Day singular text"
+  },
+  
+  "week": "Week",
+  "@week": {
+    "description": "Week singular text"
+  },
+  
+  "month": "Month",
+  "@month": {
+    "description": "Month singular text"
+  },
+  
+  "year": "Year",
+  "@year": {
+    "description": "Year singular text"
+  },
+  
+  "lifetime": "Lifetime",
+  "@lifetime": {
+    "description": "Lifetime subscription period"
+  },
+  
+  "annual": "Annual",
+  "@annual": {
+    "description": "Annual subscription period"
+  },
+  
+  "sixMonth": "6 Month",
+  "@sixMonth": {
+    "description": "Six month subscription period"
+  },
+  
+  "threeMonth": "3 Month",
+  "@threeMonth": {
+    "description": "Three month subscription period"
+  },
+  
+  "twoMonth": "2 Month",
+  "@twoMonth": {
+    "description": "Two month subscription period"
+  },
+  
+  "monthly": "Monthly",
+  "@monthly": {
+    "description": "Monthly subscription period"
+  },
+  
+  "weekly": "Weekly",
+  "@weekly": {
+    "description": "Weekly subscription period"
+  },
+  
+  "subscriptionDescription": "{price} / Month. Billed {unitLabel}",
+  "@subscriptionDescription": {
+    "description": "Subscription pricing description",
+    "placeholders": {
+      "price": {
+        "type": "String",
+        "description": "Subscription price"
+      },
+      "unitLabel": {
+        "type": "String",
+        "description": "Billing unit label"
+      }
+    }
+  },
+  
+  "giveItATry": "Give it a try",
+  "@giveItATry": {
+    "description": "Give it a try button text"
+  },
+  
+  "freeTrialDescription": "{count} {getPeriod} Free trial",
+  "@freeTrialDescription": {
+    "description": "Free trial description",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "description": "Number of free trial periods"
+      },
+      "getPeriod": {
+        "type": "String",
+        "description": "Free trial period unit"
+      }
+    }
+  },
+  
+  "annually": "Annually",
+  "@annually": {
+    "description": "Annually billing period"
+  },
+  
+  "semiAnnually": "Semi Annually",
+  "@semiAnnually": {
+    "description": "Semi annually billing period"
+  },
+  
+  "threeMonths": "Three Months",
+  "@threeMonths": {
+    "description": "Three months billing period"
+  },
+  
+  "twoMonths": "Two Months",
+  "@twoMonths": {
+    "description": "Two months billing period"
+  },
+  
+  "joinCancelledDescription": "The host has cancelled your invitation. You can no longer join the live stream.",
+  "@joinCancelledDescription": {
+    "description": "Join cancelled by host message"
+  },
+  
+  "joinedAsACoHost": "joined as a co-host",
+  "@joinedAsACoHost": {
+    "description": "Joined as co-host message"
+  },
+  
+  "minFollowersNeededToGoLive": "Min. {count} Followers needed to go Live",
+  "@minFollowersNeededToGoLive": {
+    "description": "Minimum followers needed to go live message",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "description": "Minimum number of followers required"
+      }
+    }
+  },
+  
+  "maxUserLinkAddDescription": "You can add only {limit} links in the profile.",
+  "@maxUserLinkAddDescription": {
+    "description": "Maximum user links limit message",
+    "placeholders": {
+      "limit": {
+        "type": "int",
+        "description": "Maximum number of links allowed"
+      }
+    }
+  },
+  
+  "refresh": "Refresh",
+  "@refresh": {
+    "description": "Refresh button text"
+  },
+  
+  "lost": "Lost",
+  "@lost": {
+    "description": "Lost connection text"
+  },
+  
+  "connection": "Connection",
+  "@connection": {
+    "description": "Connection text"
+  },
+  
+  "noInternetDesc": "It looks like you are not connected to the internet",
+  "@noInternetDesc": {
+    "description": "No internet connection description"
+  },
+  
+  "downloadingFailed": "Download failed.",
+  "@downloadingFailed": {
+    "description": "Download failed error message"
+  },
+  
+  "from": "From",
+  "@from": {
+    "description": "From text"
+  },
+  
+  "somethingWentWrong": "Something went wrong.",
+  "@somethingWentWrong": {
+    "description": "Something went wrong error message"
+  },
+  
+  "registrationBonusTitle": "🎉 Welcome Bonus Credited to Your Wallet!",
+  "@registrationBonusTitle": {
+    "description": "Registration bonus notification title"
+  },
+  
+  "registrationBonusDescription": "You've earned your registration bonus! Enjoy your coins and start exploring now!",
+  "@registrationBonusDescription": {
+    "description": "Registration bonus notification description"
+  },
+  
+  "youAre": "You are",
+  "@youAre": {
+    "description": "You are text"
+  },
+  
+  "member": "member",
+  "@member": {
+    "description": "Member text"
+  },
+  
+  "battleEndedGiftNotSent": "Oops!! Battle Ended Please wait for a while..",
+  "@battleEndedGiftNotSent": {
+    "description": "Battle ended gift not sent message"
+  },
+  
+  "liveStreamNotificationTitle": "Hey, {name} is now live",
+  "@liveStreamNotificationTitle": {
+    "description": "Live stream notification title",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "description": "Name of the user who went live"
+      }
+    }
+  },
+  
+  "liveStreamNotificationBody": "Hurry up and join before it ends.",
+  "@liveStreamNotificationBody": {
+    "description": "Live stream notification body"
+  },
+  
+  "livestreamHasEnded": "Livestream has ended.",
+  "@livestreamHasEnded": {
+    "description": "Livestream has ended message"
+  },
+  
+  "theHostHasTurnedOffYourVideo": "The host has turned off your Video.",
+  "@theHostHasTurnedOffYourVideo": {
+    "description": "Host turned off your video message"
+  },
+  
+  "theHostHasTurnedOffYourAudio": "The host has turned off your Audio.",
+  "@theHostHasTurnedOffYourAudio": {
+    "description": "Host turned off your audio message"
+  },
+  
+  "theCoHostHasTurnedOffTheirVideo": "The Co-Host has turned off your Video.",
+  "@theCoHostHasTurnedOffTheirVideo": {
+    "description": "Co-host turned off your video message"
+  },
+  
+  "theCoHostHasTurnedOffTheirAudio": "The Co-Host has turned off your Audio.",
+  "@theCoHostHasTurnedOffTheirAudio": {
+    "description": "Co-host turned off your audio message"
+  },
+  
+  "emailIsNotValid": "Email is not valid",
+  "@emailIsNotValid": {
+    "description": "Email is not valid error message"
+  }
+}
